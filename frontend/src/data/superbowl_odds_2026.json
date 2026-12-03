@@ -11,11 +11,11 @@
       "division": "AFC East",
       "is_playoff_team": true,
       "playoff_seed": 1,
-      "wins_actual": 8,
+      "wins_actual": 10,
       "losses_actual": 1,
       "ties_actual": 0,
-      "conference_champion_pct": 30.3,
-      "superbowl_odds_pct": 17.4
+      "conference_champion_pct": 35.8,
+      "superbowl_odds_pct": 20.6
     },
     {
       "team": "SF",
@@ -23,35 +23,35 @@
       "division": "NFC West",
       "is_playoff_team": true,
       "playoff_seed": 1,
-      "wins_actual": 8,
+      "wins_actual": 10,
       "losses_actual": 1,
       "ties_actual": 0,
-      "conference_champion_pct": 27.3,
-      "superbowl_odds_pct": 13.7
+      "conference_champion_pct": 32.4,
+      "superbowl_odds_pct": 16.4
     },
     {
       "team": "DEN",
       "conference": "AFC",
       "division": "AFC West",
       "is_playoff_team": true,
-      "playoff_seed": 3,
-      "wins_actual": 7,
-      "losses_actual": 2,
+      "playoff_seed": 2,
+      "wins_actual": 8,
+      "losses_actual": 3,
       "ties_actual": 0,
-      "conference_champion_pct": 18.2,
-      "superbowl_odds_pct": 9.5
+      "conference_champion_pct": 16.0,
+      "superbowl_odds_pct": 8.3
     },
     {
       "team": "DET",
       "conference": "NFC",
       "division": "NFC North",
       "is_playoff_team": true,
-      "playoff_seed": 2,
-      "wins_actual": 7,
-      "losses_actual": 2,
+      "playoff_seed": 6,
+      "wins_actual": 8,
+      "losses_actual": 3,
       "ties_actual": 0,
-      "conference_champion_pct": 18.1,
-      "superbowl_odds_pct": 9.2
+      "conference_champion_pct": 14.0,
+      "superbowl_odds_pct": 6.9
     },
     {
       "team": "MIN",
@@ -59,11 +59,35 @@
       "division": "NFC North",
       "is_playoff_team": true,
       "playoff_seed": 5,
-      "wins_actual": 7,
+      "wins_actual": 8,
+      "losses_actual": 3,
+      "ties_actual": 0,
+      "conference_champion_pct": 13.7,
+      "superbowl_odds_pct": 6.6
+    },
+    {
+      "team": "CHI",
+      "conference": "NFC",
+      "division": "NFC North",
+      "is_playoff_team": true,
+      "playoff_seed": 2,
+      "wins_actual": 9,
       "losses_actual": 2,
       "ties_actual": 0,
-      "conference_champion_pct": 16.2,
-      "superbowl_odds_pct": 7.8
+      "conference_champion_pct": 13.3,
+      "superbowl_odds_pct": 6.4
+    },
+    {
+      "team": "JAX",
+      "conference": "AFC",
+      "division": "AFC South",
+      "is_playoff_team": true,
+      "playoff_seed": 3,
+      "wins_actual": 8,
+      "losses_actual": 3,
+      "ties_actual": 0,
+      "conference_champion_pct": 11.2,
+      "superbowl_odds_pct": 5.3
     },
     {
       "team": "KC",
@@ -71,23 +95,11 @@
       "division": "AFC West",
       "is_playoff_team": true,
       "playoff_seed": 5,
-      "wins_actual": 7,
-      "losses_actual": 2,
+      "wins_actual": 8,
+      "losses_actual": 3,
       "ties_actual": 0,
-      "conference_champion_pct": 12.4,
-      "superbowl_odds_pct": 6.2
-    },
-    {
-      "team": "JAX",
-      "conference": "AFC",
-      "division": "AFC South",
-      "is_playoff_team": true,
-      "playoff_seed": 2,
-      "wins_actual": 7,
-      "losses_actual": 2,
-      "ties_actual": 0,
-      "conference_champion_pct": 12.9,
-      "superbowl_odds_pct": 6.1
+      "conference_champion_pct": 11.1,
+      "superbowl_odds_pct": 5.2
     },
     {
       "team": "CIN",
@@ -95,11 +107,11 @@
       "division": "AFC North",
       "is_playoff_team": true,
       "playoff_seed": 4,
-      "wins_actual": 7,
-      "losses_actual": 2,
+      "wins_actual": 8,
+      "losses_actual": 3,
       "ties_actual": 0,
-      "conference_champion_pct": 9.8,
-      "superbowl_odds_pct": 4.8
+      "conference_champion_pct": 9.4,
+      "superbowl_odds_pct": 4.7
     },
     {
       "team": "PIT",
@@ -107,47 +119,95 @@
       "division": "AFC North",
       "is_playoff_team": true,
       "playoff_seed": 6,
-      "wins_actual": 6,
-      "losses_actual": 3,
-      "ties_actual": 0,
-      "conference_champion_pct": 9.4,
-      "superbowl_odds_pct": 4.8
-    },
-    {
-      "team": "CHI",
-      "conference": "NFC",
-      "division": "NFC North",
-      "is_playoff_team": true,
-      "playoff_seed": 6,
       "wins_actual": 7,
-      "losses_actual": 2,
-      "ties_actual": 0,
-      "conference_champion_pct": 8.1,
-      "superbowl_odds_pct": 3.7
-    },
-    {
-      "team": "SEA",
-      "conference": "NFC",
-      "division": "NFC West",
-      "is_playoff_team": true,
-      "playoff_seed": 7,
-      "wins_actual": 6,
       "losses_actual": 4,
       "ties_actual": 0,
-      "conference_champion_pct": 7.0,
-      "superbowl_odds_pct": 3.5
+      "conference_champion_pct": 9.5,
+      "superbowl_odds_pct": 4.7
     },
     {
       "team": "LA",
       "conference": "NFC",
       "division": "NFC West",
+      "is_playoff_team": true,
+      "playoff_seed": 7,
+      "wins_actual": 7,
+      "losses_actual": 4,
+      "ties_actual": 0,
+      "conference_champion_pct": 5.9,
+      "superbowl_odds_pct": 2.9
+    },
+    {
+      "team": "CAR",
+      "conference": "NFC",
+      "division": "NFC South",
+      "is_playoff_team": true,
+      "playoff_seed": 3,
+      "wins_actual": 6,
+      "losses_actual": 5,
+      "ties_actual": 0,
+      "conference_champion_pct": 7.0,
+      "superbowl_odds_pct": 2.8
+    },
+    {
+      "team": "NE",
+      "conference": "AFC",
+      "division": "AFC East",
+      "is_playoff_team": true,
+      "playoff_seed": 7,
+      "wins_actual": 6,
+      "losses_actual": 5,
+      "ties_actual": 0,
+      "conference_champion_pct": 4.4,
+      "superbowl_odds_pct": 2.1
+    },
+    {
+      "team": "NYG",
+      "conference": "NFC",
+      "division": "NFC East",
+      "is_playoff_team": true,
+      "playoff_seed": 4,
+      "wins_actual": 7,
+      "losses_actual": 3,
+      "ties_actual": 1,
+      "conference_champion_pct": 5.1,
+      "superbowl_odds_pct": 2.0
+    },
+    {
+      "team": "SEA",
+      "conference": "NFC",
+      "division": "NFC West",
       "is_playoff_team": false,
       "playoff_seed": null,
       "wins_actual": 6,
-      "losses_actual": 4,
+      "losses_actual": 5,
       "ties_actual": 0,
-      "conference_champion_pct": 4.5,
-      "superbowl_odds_pct": 2.1
+      "conference_champion_pct": 4.0,
+      "superbowl_odds_pct": 1.9
+    },
+    {
+      "team": "WAS",
+      "conference": "NFC",
+      "division": "NFC East",
+      "is_playoff_team": false,
+      "playoff_seed": null,
+      "wins_actual": 5,
+      "losses_actual": 5,
+      "ties_actual": 1,
+      "conference_champion_pct": 1.9,
+      "superbowl_odds_pct": 0.8
+    },
+    {
+      "team": "CLE",
+      "conference": "AFC",
+      "division": "AFC North",
+      "is_playoff_team": false,
+      "playoff_seed": null,
+      "wins_actual": 6,
+      "losses_actual": 5,
+      "ties_actual": 0,
+      "conference_champion_pct": 1.4,
+      "superbowl_odds_pct": 0.6
     },
     {
       "team": "GB",
@@ -156,94 +216,34 @@
       "is_playoff_team": false,
       "playoff_seed": null,
       "wins_actual": 6,
-      "losses_actual": 4,
+      "losses_actual": 5,
       "ties_actual": 0,
-      "conference_champion_pct": 4.2,
-      "superbowl_odds_pct": 1.9
+      "conference_champion_pct": 1.4,
+      "superbowl_odds_pct": 0.6
     },
     {
-      "team": "CLE",
+      "team": "HOU",
       "conference": "AFC",
-      "division": "AFC North",
-      "is_playoff_team": true,
-      "playoff_seed": 7,
-      "wins_actual": 6,
-      "losses_actual": 4,
-      "ties_actual": 0,
-      "conference_champion_pct": 2.9,
-      "superbowl_odds_pct": 1.4
-    },
-    {
-      "team": "TB",
-      "conference": "NFC",
-      "division": "NFC South",
+      "division": "AFC South",
       "is_playoff_team": false,
       "playoff_seed": null,
-      "wins_actual": 3,
+      "wins_actual": 5,
       "losses_actual": 6,
       "ties_actual": 0,
-      "conference_champion_pct": 3.0,
-      "superbowl_odds_pct": 1.4
+      "conference_champion_pct": 1.1,
+      "superbowl_odds_pct": 0.6
     },
     {
-      "team": "NE",
-      "conference": "AFC",
-      "division": "AFC East",
-      "is_playoff_team": false,
-      "playoff_seed": null,
-      "wins_actual": 5,
-      "losses_actual": 5,
-      "ties_actual": 0,
-      "conference_champion_pct": 2.6,
-      "superbowl_odds_pct": 1.2
-    },
-    {
-      "team": "NYG",
-      "conference": "NFC",
-      "division": "NFC East",
-      "is_playoff_team": true,
-      "playoff_seed": 3,
-      "wins_actual": 5,
-      "losses_actual": 3,
-      "ties_actual": 1,
-      "conference_champion_pct": 3.5,
-      "superbowl_odds_pct": 1.2
-    },
-    {
-      "team": "CAR",
-      "conference": "NFC",
-      "division": "NFC South",
-      "is_playoff_team": true,
-      "playoff_seed": 4,
-      "wins_actual": 4,
-      "losses_actual": 5,
-      "ties_actual": 0,
-      "conference_champion_pct": 2.9,
-      "superbowl_odds_pct": 1.1
-    },
-    {
-      "team": "DAL",
+      "team": "PHI",
       "conference": "NFC",
       "division": "NFC East",
       "is_playoff_team": false,
       "playoff_seed": null,
       "wins_actual": 4,
-      "losses_actual": 6,
+      "losses_actual": 7,
       "ties_actual": 0,
-      "conference_champion_pct": 1.9,
-      "superbowl_odds_pct": 0.8
-    },
-    {
-      "team": "WAS",
-      "conference": "NFC",
-      "division": "NFC East",
-      "is_playoff_team": false,
-      "playoff_seed": null,
-      "wins_actual": 3,
-      "losses_actual": 5,
-      "ties_actual": 1,
-      "conference_champion_pct": 1.5,
-      "superbowl_odds_pct": 0.7
+      "conference_champion_pct": 0.5,
+      "superbowl_odds_pct": 0.2
     },
     {
       "team": "ATL",
@@ -252,34 +252,22 @@
       "is_playoff_team": false,
       "playoff_seed": null,
       "wins_actual": 3,
+      "losses_actual": 8,
+      "ties_actual": 0,
+      "conference_champion_pct": 0.2,
+      "superbowl_odds_pct": 0.1
+    },
+    {
+      "team": "DAL",
+      "conference": "NFC",
+      "division": "NFC East",
+      "is_playoff_team": false,
+      "playoff_seed": null,
+      "wins_actual": 5,
       "losses_actual": 7,
       "ties_actual": 0,
-      "conference_champion_pct": 0.7,
-      "superbowl_odds_pct": 0.3
-    },
-    {
-      "team": "BAL",
-      "conference": "AFC",
-      "division": "AFC North",
-      "is_playoff_team": false,
-      "playoff_seed": null,
-      "wins_actual": 4,
-      "losses_actual": 6,
-      "ties_actual": 0,
-      "conference_champion_pct": 0.8,
-      "superbowl_odds_pct": 0.3
-    },
-    {
-      "team": "HOU",
-      "conference": "AFC",
-      "division": "AFC South",
-      "is_playoff_team": false,
-      "playoff_seed": null,
-      "wins_actual": 3,
-      "losses_actual": 6,
-      "ties_actual": 0,
-      "conference_champion_pct": 0.5,
-      "superbowl_odds_pct": 0.3
+      "conference_champion_pct": 0.3,
+      "superbowl_odds_pct": 0.1
     },
     {
       "team": "NO",
@@ -288,22 +276,22 @@
       "is_playoff_team": false,
       "playoff_seed": null,
       "wins_actual": 3,
-      "losses_actual": 6,
+      "losses_actual": 8,
       "ties_actual": 0,
-      "conference_champion_pct": 0.7,
-      "superbowl_odds_pct": 0.3
+      "conference_champion_pct": 0.2,
+      "superbowl_odds_pct": 0.1
     },
     {
-      "team": "PHI",
+      "team": "TB",
       "conference": "NFC",
-      "division": "NFC East",
+      "division": "NFC South",
       "is_playoff_team": false,
       "playoff_seed": null,
-      "wins_actual": 2,
-      "losses_actual": 7,
+      "wins_actual": 3,
+      "losses_actual": 8,
       "ties_actual": 0,
-      "conference_champion_pct": 0.5,
-      "superbowl_odds_pct": 0.3
+      "conference_champion_pct": 0.2,
+      "superbowl_odds_pct": 0.1
     },
     {
       "team": "ARI",
@@ -312,9 +300,21 @@
       "is_playoff_team": false,
       "playoff_seed": null,
       "wins_actual": 3,
-      "losses_actual": 7,
+      "losses_actual": 9,
       "ties_actual": 0,
       "conference_champion_pct": 0.0,
+      "superbowl_odds_pct": 0.0
+    },
+    {
+      "team": "BAL",
+      "conference": "AFC",
+      "division": "AFC North",
+      "is_playoff_team": false,
+      "playoff_seed": null,
+      "wins_actual": 4,
+      "losses_actual": 8,
+      "ties_actual": 0,
+      "conference_champion_pct": 0.1,
       "superbowl_odds_pct": 0.0
     },
     {
@@ -324,7 +324,7 @@
       "is_playoff_team": false,
       "playoff_seed": null,
       "wins_actual": 3,
-      "losses_actual": 7,
+      "losses_actual": 9,
       "ties_actual": 0,
       "conference_champion_pct": 0.0,
       "superbowl_odds_pct": 0.0
@@ -336,7 +336,7 @@
       "is_playoff_team": false,
       "playoff_seed": null,
       "wins_actual": 1,
-      "losses_actual": 8,
+      "losses_actual": 10,
       "ties_actual": 0,
       "conference_champion_pct": 0.0,
       "superbowl_odds_pct": 0.0
@@ -347,8 +347,8 @@
       "division": "AFC West",
       "is_playoff_team": false,
       "playoff_seed": null,
-      "wins_actual": 4,
-      "losses_actual": 6,
+      "wins_actual": 5,
+      "losses_actual": 7,
       "ties_actual": 0,
       "conference_champion_pct": 0.1,
       "superbowl_odds_pct": 0.0
@@ -360,7 +360,7 @@
       "is_playoff_team": false,
       "playoff_seed": null,
       "wins_actual": 1,
-      "losses_actual": 8,
+      "losses_actual": 10,
       "ties_actual": 0,
       "conference_champion_pct": 0.0,
       "superbowl_odds_pct": 0.0
@@ -371,7 +371,7 @@
       "division": "AFC East",
       "is_playoff_team": false,
       "playoff_seed": null,
-      "wins_actual": 2,
+      "wins_actual": 4,
       "losses_actual": 8,
       "ties_actual": 0,
       "conference_champion_pct": 0.0,
@@ -384,7 +384,7 @@
       "is_playoff_team": false,
       "playoff_seed": null,
       "wins_actual": 1,
-      "losses_actual": 8,
+      "losses_actual": 10,
       "ties_actual": 0,
       "conference_champion_pct": 0.0,
       "superbowl_odds_pct": 0.0

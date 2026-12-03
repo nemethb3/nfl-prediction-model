@@ -1093,6 +1093,126 @@
           "result": "win",
           "actual_winner": "LAC",
           "pnl_units": 1.85
+        },
+        {
+          "week": 11,
+          "matchup": "IND @ HOU",
+          "bet_team": "IND",
+          "bet_side": "away",
+          "odds": 500.0,
+          "result": "loss",
+          "actual_winner": "HOU",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 11,
+          "matchup": "MIA @ BUF",
+          "bet_team": "MIA",
+          "bet_side": "away",
+          "odds": 850.0,
+          "result": "loss",
+          "actual_winner": "BUF",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 11,
+          "matchup": "BAL @ CAR",
+          "bet_team": "CAR",
+          "bet_side": "home",
+          "odds": -142.0,
+          "result": "win",
+          "actual_winner": "CAR",
+          "pnl_units": 0.704
+        },
+        {
+          "week": 11,
+          "matchup": "NO @ CHI",
+          "bet_team": "NO",
+          "bet_side": "away",
+          "odds": 500.0,
+          "result": "loss",
+          "actual_winner": "CHI",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 11,
+          "matchup": "TEN @ DAL",
+          "bet_team": "TEN",
+          "bet_side": "away",
+          "odds": 295.0,
+          "result": "loss",
+          "actual_winner": "DAL",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 11,
+          "matchup": "TB @ DET",
+          "bet_team": "TB",
+          "bet_side": "away",
+          "odds": 220.0,
+          "result": "loss",
+          "actual_winner": "DET",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 11,
+          "matchup": "ARI @ KC",
+          "bet_team": "ARI",
+          "bet_side": "away",
+          "odds": 850.0,
+          "result": "loss",
+          "actual_winner": "KC",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 11,
+          "matchup": "JAX @ NYG",
+          "bet_team": "JAX",
+          "bet_side": "away",
+          "odds": -265.0,
+          "result": "loss",
+          "actual_winner": "NYG",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 11,
+          "matchup": "NYJ @ LAC",
+          "bet_team": "NYJ",
+          "bet_side": "away",
+          "odds": 150.0,
+          "result": "win",
+          "actual_winner": "NYJ",
+          "pnl_units": 1.5
+        },
+        {
+          "week": 11,
+          "matchup": "LV @ DEN",
+          "bet_team": "LV",
+          "bet_side": "away",
+          "odds": 410.0,
+          "result": "loss",
+          "actual_winner": "DEN",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 11,
+          "matchup": "PIT @ PHI",
+          "bet_team": "PHI",
+          "bet_side": "home",
+          "odds": 180.0,
+          "result": "win",
+          "actual_winner": "PHI",
+          "pnl_units": 1.8
+        },
+        {
+          "week": 11,
+          "matchup": "MIN @ SF",
+          "bet_team": "MIN",
+          "bet_side": "away",
+          "odds": 136.0,
+          "result": "loss",
+          "actual_winner": "SF",
+          "pnl_units": -1.0
         }
       ],
       "weekly_summary": {
@@ -1175,16 +1295,24 @@
           "pushes": 0,
           "win_pct": 33.3,
           "pnl_units": -2.434
+        },
+        "11": {
+          "total_bets": 12,
+          "wins": 3,
+          "losses": 9,
+          "pushes": 0,
+          "win_pct": 25.0,
+          "pnl_units": -4.996
         }
       },
       "season_summary": {
-        "total_bets": 109,
-        "wins": 39,
-        "losses": 70,
+        "total_bets": 121,
+        "wins": 42,
+        "losses": 79,
         "pushes": 0,
-        "win_pct": 35.8,
-        "pnl_units": -8.8,
-        "roi_pct": -8.07
+        "win_pct": 34.7,
+        "pnl_units": -13.796,
+        "roi_pct": -11.4
       }
     },
     "ats": {
@@ -2278,6 +2406,126 @@
           "result": "win",
           "actual_winner": "LAC",
           "pnl_units": 0.893
+        },
+        {
+          "week": 11,
+          "matchup": "IND @ HOU",
+          "bet_team": "IND",
+          "bet_side": "away",
+          "odds": -112.0,
+          "result": "loss",
+          "actual_winner": "HOU",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 11,
+          "matchup": "MIA @ BUF",
+          "bet_team": "MIA",
+          "bet_side": "away",
+          "odds": -112.0,
+          "result": "loss",
+          "actual_winner": "BUF",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 11,
+          "matchup": "BAL @ CAR",
+          "bet_team": "CAR",
+          "bet_side": "home",
+          "odds": -115.0,
+          "result": "loss",
+          "actual_winner": "CAR",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 11,
+          "matchup": "NO @ CHI",
+          "bet_team": "NO",
+          "bet_side": "away",
+          "odds": -108.0,
+          "result": "win",
+          "actual_winner": "CHI",
+          "pnl_units": 0.926
+        },
+        {
+          "week": 11,
+          "matchup": "TEN @ DAL",
+          "bet_team": "TEN",
+          "bet_side": "away",
+          "odds": -115.0,
+          "result": "loss",
+          "actual_winner": "DAL",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 11,
+          "matchup": "TB @ DET",
+          "bet_team": "TB",
+          "bet_side": "away",
+          "odds": -110.0,
+          "result": "loss",
+          "actual_winner": "DET",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 11,
+          "matchup": "ARI @ KC",
+          "bet_team": "ARI",
+          "bet_side": "away",
+          "odds": -115.0,
+          "result": "loss",
+          "actual_winner": "KC",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 11,
+          "matchup": "JAX @ NYG",
+          "bet_team": "JAX",
+          "bet_side": "away",
+          "odds": -110.0,
+          "result": "loss",
+          "actual_winner": "NYG",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 11,
+          "matchup": "NYJ @ LAC",
+          "bet_team": "NYJ",
+          "bet_side": "away",
+          "odds": -118.0,
+          "result": "win",
+          "actual_winner": "NYJ",
+          "pnl_units": 0.847
+        },
+        {
+          "week": 11,
+          "matchup": "LV @ DEN",
+          "bet_team": "LV",
+          "bet_side": "away",
+          "odds": -108.0,
+          "result": "loss",
+          "actual_winner": "DEN",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 11,
+          "matchup": "PIT @ PHI",
+          "bet_team": "PHI",
+          "bet_side": "home",
+          "odds": -108.0,
+          "result": "win",
+          "actual_winner": "PHI",
+          "pnl_units": 0.926
+        },
+        {
+          "week": 11,
+          "matchup": "MIN @ SF",
+          "bet_team": "MIN",
+          "bet_side": "away",
+          "odds": -108.0,
+          "result": "loss",
+          "actual_winner": "SF",
+          "pnl_units": -1.0
         }
       ],
       "weekly_summary": {
@@ -2360,16 +2608,24 @@
           "pushes": 0,
           "win_pct": 41.7,
           "pnl_units": -2.449
+        },
+        "11": {
+          "total_bets": 12,
+          "wins": 3,
+          "losses": 9,
+          "pushes": 0,
+          "win_pct": 25.0,
+          "pnl_units": -6.301
         }
       },
       "season_summary": {
-        "total_bets": 109,
-        "wins": 50,
-        "losses": 55,
+        "total_bets": 121,
+        "wins": 53,
+        "losses": 64,
         "pushes": 4,
-        "win_pct": 47.6,
-        "pnl_units": -9.665,
-        "roi_pct": -9.2
+        "win_pct": 45.3,
+        "pnl_units": -15.966,
+        "roi_pct": -13.65
       }
     }
   },
@@ -3697,6 +3953,126 @@
           "result": "loss",
           "actual_winner": "LAC",
           "pnl_units": -1.0
+        },
+        {
+          "week": 11,
+          "matchup": "IND @ HOU",
+          "bet_team": "HOU",
+          "bet_side": "home",
+          "odds": -700.0,
+          "result": "win",
+          "actual_winner": "HOU",
+          "pnl_units": 0.143
+        },
+        {
+          "week": 11,
+          "matchup": "MIA @ BUF",
+          "bet_team": "BUF",
+          "bet_side": "home",
+          "odds": -1450.0,
+          "result": "win",
+          "actual_winner": "BUF",
+          "pnl_units": 0.069
+        },
+        {
+          "week": 11,
+          "matchup": "BAL @ CAR",
+          "bet_team": "CAR",
+          "bet_side": "home",
+          "odds": -142.0,
+          "result": "win",
+          "actual_winner": "CAR",
+          "pnl_units": 0.704
+        },
+        {
+          "week": 11,
+          "matchup": "NO @ CHI",
+          "bet_team": "CHI",
+          "bet_side": "home",
+          "odds": -700.0,
+          "result": "win",
+          "actual_winner": "CHI",
+          "pnl_units": 0.143
+        },
+        {
+          "week": 11,
+          "matchup": "TEN @ DAL",
+          "bet_team": "DAL",
+          "bet_side": "home",
+          "odds": -375.0,
+          "result": "win",
+          "actual_winner": "DAL",
+          "pnl_units": 0.267
+        },
+        {
+          "week": 11,
+          "matchup": "TB @ DET",
+          "bet_team": "DET",
+          "bet_side": "home",
+          "odds": -270.0,
+          "result": "win",
+          "actual_winner": "DET",
+          "pnl_units": 0.37
+        },
+        {
+          "week": 11,
+          "matchup": "ARI @ KC",
+          "bet_team": "KC",
+          "bet_side": "home",
+          "odds": -1450.0,
+          "result": "win",
+          "actual_winner": "KC",
+          "pnl_units": 0.069
+        },
+        {
+          "week": 11,
+          "matchup": "JAX @ NYG",
+          "bet_team": "JAX",
+          "bet_side": "away",
+          "odds": -265.0,
+          "result": "loss",
+          "actual_winner": "NYG",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 11,
+          "matchup": "NYJ @ LAC",
+          "bet_team": "LAC",
+          "bet_side": "home",
+          "odds": -180.0,
+          "result": "loss",
+          "actual_winner": "NYJ",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 11,
+          "matchup": "LV @ DEN",
+          "bet_team": "DEN",
+          "bet_side": "home",
+          "odds": -550.0,
+          "result": "win",
+          "actual_winner": "DEN",
+          "pnl_units": 0.182
+        },
+        {
+          "week": 11,
+          "matchup": "PIT @ PHI",
+          "bet_team": "PIT",
+          "bet_side": "away",
+          "odds": -218.0,
+          "result": "loss",
+          "actual_winner": "PHI",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 11,
+          "matchup": "MIN @ SF",
+          "bet_team": "SF",
+          "bet_side": "home",
+          "odds": -162.0,
+          "result": "win",
+          "actual_winner": "SF",
+          "pnl_units": 0.617
         }
       ],
       "weekly_summary": {
@@ -3779,16 +4155,24 @@
           "pushes": 0,
           "win_pct": 66.7,
           "pnl_units": -0.464
+        },
+        "11": {
+          "total_bets": 12,
+          "wins": 9,
+          "losses": 3,
+          "pushes": 0,
+          "win_pct": 75.0,
+          "pnl_units": -0.436
         }
       },
       "season_summary": {
-        "total_bets": 132,
-        "wins": 88,
-        "losses": 44,
+        "total_bets": 144,
+        "wins": 97,
+        "losses": 47,
         "pushes": 0,
-        "win_pct": 66.7,
-        "pnl_units": -1.593,
-        "roi_pct": -1.21
+        "win_pct": 67.4,
+        "pnl_units": -2.029,
+        "roi_pct": -1.41
       }
     },
     "ats": {
@@ -5112,6 +5496,126 @@
           "result": "loss",
           "actual_winner": "LAC",
           "pnl_units": -1.0
+        },
+        {
+          "week": 11,
+          "matchup": "IND @ HOU",
+          "bet_team": "HOU",
+          "bet_side": "home",
+          "odds": -108.0,
+          "result": "win",
+          "actual_winner": "HOU",
+          "pnl_units": 0.926
+        },
+        {
+          "week": 11,
+          "matchup": "MIA @ BUF",
+          "bet_team": "BUF",
+          "bet_side": "home",
+          "odds": -108.0,
+          "result": "win",
+          "actual_winner": "BUF",
+          "pnl_units": 0.926
+        },
+        {
+          "week": 11,
+          "matchup": "BAL @ CAR",
+          "bet_team": "CAR",
+          "bet_side": "home",
+          "odds": -115.0,
+          "result": "loss",
+          "actual_winner": "CAR",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 11,
+          "matchup": "NO @ CHI",
+          "bet_team": "CHI",
+          "bet_side": "home",
+          "odds": -112.0,
+          "result": "loss",
+          "actual_winner": "CHI",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 11,
+          "matchup": "TEN @ DAL",
+          "bet_team": "DAL",
+          "bet_side": "home",
+          "odds": -105.0,
+          "result": "win",
+          "actual_winner": "DAL",
+          "pnl_units": 0.952
+        },
+        {
+          "week": 11,
+          "matchup": "TB @ DET",
+          "bet_team": "DET",
+          "bet_side": "home",
+          "odds": -110.0,
+          "result": "win",
+          "actual_winner": "DET",
+          "pnl_units": 0.909
+        },
+        {
+          "week": 11,
+          "matchup": "ARI @ KC",
+          "bet_team": "KC",
+          "bet_side": "home",
+          "odds": -105.0,
+          "result": "win",
+          "actual_winner": "KC",
+          "pnl_units": 0.952
+        },
+        {
+          "week": 11,
+          "matchup": "JAX @ NYG",
+          "bet_team": "JAX",
+          "bet_side": "away",
+          "odds": -110.0,
+          "result": "loss",
+          "actual_winner": "NYG",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 11,
+          "matchup": "NYJ @ LAC",
+          "bet_team": "LAC",
+          "bet_side": "home",
+          "odds": -102.0,
+          "result": "loss",
+          "actual_winner": "NYJ",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 11,
+          "matchup": "LV @ DEN",
+          "bet_team": "DEN",
+          "bet_side": "home",
+          "odds": -112.0,
+          "result": "win",
+          "actual_winner": "DEN",
+          "pnl_units": 0.893
+        },
+        {
+          "week": 11,
+          "matchup": "PIT @ PHI",
+          "bet_team": "PIT",
+          "bet_side": "away",
+          "odds": -112.0,
+          "result": "loss",
+          "actual_winner": "PHI",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 11,
+          "matchup": "MIN @ SF",
+          "bet_team": "SF",
+          "bet_side": "home",
+          "odds": -112.0,
+          "result": "win",
+          "actual_winner": "SF",
+          "pnl_units": 0.893
         }
       ],
       "weekly_summary": {
@@ -5194,16 +5698,24 @@
           "pushes": 0,
           "win_pct": 58.3,
           "pnl_units": 1.419
+        },
+        "11": {
+          "total_bets": 12,
+          "wins": 7,
+          "losses": 5,
+          "pushes": 0,
+          "win_pct": 58.3,
+          "pnl_units": 1.451
         }
       },
       "season_summary": {
-        "total_bets": 132,
-        "wins": 64,
-        "losses": 63,
+        "total_bets": 144,
+        "wins": 71,
+        "losses": 68,
         "pushes": 5,
-        "win_pct": 50.4,
-        "pnl_units": -4.632,
-        "roi_pct": -3.65
+        "win_pct": 51.1,
+        "pnl_units": -3.181,
+        "roi_pct": -2.29
       }
     }
   },
@@ -6531,6 +7043,126 @@
           "result": "win",
           "actual_winner": "LAC",
           "pnl_units": 1.85
+        },
+        {
+          "week": 11,
+          "matchup": "IND @ HOU",
+          "bet_team": "IND",
+          "bet_side": "away",
+          "odds": 500.0,
+          "result": "loss",
+          "actual_winner": "HOU",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 11,
+          "matchup": "MIA @ BUF",
+          "bet_team": "MIA",
+          "bet_side": "away",
+          "odds": 850.0,
+          "result": "loss",
+          "actual_winner": "BUF",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 11,
+          "matchup": "BAL @ CAR",
+          "bet_team": "BAL",
+          "bet_side": "away",
+          "odds": 120.0,
+          "result": "loss",
+          "actual_winner": "CAR",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 11,
+          "matchup": "NO @ CHI",
+          "bet_team": "NO",
+          "bet_side": "away",
+          "odds": 500.0,
+          "result": "loss",
+          "actual_winner": "CHI",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 11,
+          "matchup": "TEN @ DAL",
+          "bet_team": "TEN",
+          "bet_side": "away",
+          "odds": 295.0,
+          "result": "loss",
+          "actual_winner": "DAL",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 11,
+          "matchup": "TB @ DET",
+          "bet_team": "TB",
+          "bet_side": "away",
+          "odds": 220.0,
+          "result": "loss",
+          "actual_winner": "DET",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 11,
+          "matchup": "ARI @ KC",
+          "bet_team": "ARI",
+          "bet_side": "away",
+          "odds": 850.0,
+          "result": "loss",
+          "actual_winner": "KC",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 11,
+          "matchup": "JAX @ NYG",
+          "bet_team": "NYG",
+          "bet_side": "home",
+          "odds": 215.0,
+          "result": "win",
+          "actual_winner": "NYG",
+          "pnl_units": 2.15
+        },
+        {
+          "week": 11,
+          "matchup": "NYJ @ LAC",
+          "bet_team": "NYJ",
+          "bet_side": "away",
+          "odds": 150.0,
+          "result": "win",
+          "actual_winner": "NYJ",
+          "pnl_units": 1.5
+        },
+        {
+          "week": 11,
+          "matchup": "LV @ DEN",
+          "bet_team": "LV",
+          "bet_side": "away",
+          "odds": 410.0,
+          "result": "loss",
+          "actual_winner": "DEN",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 11,
+          "matchup": "PIT @ PHI",
+          "bet_team": "PHI",
+          "bet_side": "home",
+          "odds": 180.0,
+          "result": "win",
+          "actual_winner": "PHI",
+          "pnl_units": 1.8
+        },
+        {
+          "week": 11,
+          "matchup": "MIN @ SF",
+          "bet_team": "MIN",
+          "bet_side": "away",
+          "odds": 136.0,
+          "result": "loss",
+          "actual_winner": "SF",
+          "pnl_units": -1.0
         }
       ],
       "weekly_summary": {
@@ -6613,16 +7245,24 @@
           "pushes": 0,
           "win_pct": 33.3,
           "pnl_units": -1.75
+        },
+        "11": {
+          "total_bets": 12,
+          "wins": 3,
+          "losses": 9,
+          "pushes": 0,
+          "win_pct": 25.0,
+          "pnl_units": -3.55
         }
       },
       "season_summary": {
-        "total_bets": 132,
-        "wins": 44,
-        "losses": 88,
+        "total_bets": 144,
+        "wins": 47,
+        "losses": 97,
         "pushes": 0,
-        "win_pct": 33.3,
-        "pnl_units": -11.446,
-        "roi_pct": -8.67
+        "win_pct": 32.6,
+        "pnl_units": -14.996,
+        "roi_pct": -10.41
       }
     },
     "ats": {
@@ -7946,6 +8586,126 @@
           "result": "win",
           "actual_winner": "LAC",
           "pnl_units": 0.893
+        },
+        {
+          "week": 11,
+          "matchup": "IND @ HOU",
+          "bet_team": "IND",
+          "bet_side": "away",
+          "odds": -112.0,
+          "result": "loss",
+          "actual_winner": "HOU",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 11,
+          "matchup": "MIA @ BUF",
+          "bet_team": "MIA",
+          "bet_side": "away",
+          "odds": -112.0,
+          "result": "loss",
+          "actual_winner": "BUF",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 11,
+          "matchup": "BAL @ CAR",
+          "bet_team": "BAL",
+          "bet_side": "away",
+          "odds": -105.0,
+          "result": "win",
+          "actual_winner": "CAR",
+          "pnl_units": 0.952
+        },
+        {
+          "week": 11,
+          "matchup": "NO @ CHI",
+          "bet_team": "NO",
+          "bet_side": "away",
+          "odds": -108.0,
+          "result": "win",
+          "actual_winner": "CHI",
+          "pnl_units": 0.926
+        },
+        {
+          "week": 11,
+          "matchup": "TEN @ DAL",
+          "bet_team": "TEN",
+          "bet_side": "away",
+          "odds": -115.0,
+          "result": "loss",
+          "actual_winner": "DAL",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 11,
+          "matchup": "TB @ DET",
+          "bet_team": "TB",
+          "bet_side": "away",
+          "odds": -110.0,
+          "result": "loss",
+          "actual_winner": "DET",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 11,
+          "matchup": "ARI @ KC",
+          "bet_team": "ARI",
+          "bet_side": "away",
+          "odds": -115.0,
+          "result": "loss",
+          "actual_winner": "KC",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 11,
+          "matchup": "JAX @ NYG",
+          "bet_team": "NYG",
+          "bet_side": "home",
+          "odds": -110.0,
+          "result": "win",
+          "actual_winner": "NYG",
+          "pnl_units": 0.909
+        },
+        {
+          "week": 11,
+          "matchup": "NYJ @ LAC",
+          "bet_team": "NYJ",
+          "bet_side": "away",
+          "odds": -118.0,
+          "result": "win",
+          "actual_winner": "NYJ",
+          "pnl_units": 0.847
+        },
+        {
+          "week": 11,
+          "matchup": "LV @ DEN",
+          "bet_team": "LV",
+          "bet_side": "away",
+          "odds": -108.0,
+          "result": "loss",
+          "actual_winner": "DEN",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 11,
+          "matchup": "PIT @ PHI",
+          "bet_team": "PHI",
+          "bet_side": "home",
+          "odds": -108.0,
+          "result": "win",
+          "actual_winner": "PHI",
+          "pnl_units": 0.926
+        },
+        {
+          "week": 11,
+          "matchup": "MIN @ SF",
+          "bet_team": "MIN",
+          "bet_side": "away",
+          "odds": -108.0,
+          "result": "loss",
+          "actual_winner": "SF",
+          "pnl_units": -1.0
         }
       ],
       "weekly_summary": {
@@ -8028,19 +8788,27 @@
           "pushes": 0,
           "win_pct": 41.7,
           "pnl_units": -2.356
+        },
+        "11": {
+          "total_bets": 12,
+          "wins": 5,
+          "losses": 7,
+          "pushes": 0,
+          "win_pct": 41.7,
+          "pnl_units": -2.44
         }
       },
       "season_summary": {
-        "total_bets": 132,
-        "wins": 63,
-        "losses": 64,
+        "total_bets": 144,
+        "wins": 68,
+        "losses": 71,
         "pushes": 5,
-        "win_pct": 49.6,
-        "pnl_units": -6.672,
-        "roi_pct": -5.25
+        "win_pct": 48.9,
+        "pnl_units": -9.112,
+        "roi_pct": -6.56
       }
     }
   },
-  "real_odds_coverage_note": "132/150 real completed 2026 games had a real, joined ESPN closing-line spread + moneyline (see join_espn_odds_2026.py) - only those are bet here. Coverage grows weekly as more games complete and more real odds get collected.",
+  "real_odds_coverage_note": "144/179 real completed 2026 games had a real, joined ESPN closing-line spread + moneyline (see join_espn_odds_2026.py) - only those are bet here. Coverage grows weekly as more games complete and more real odds get collected.",
   "ats_juice_assumption": "Standard -110 both sides (see betting_backtest_2026.py docstring) - ESPN's already-collected 2026 odds don't include a captured per-side spread price."
 }

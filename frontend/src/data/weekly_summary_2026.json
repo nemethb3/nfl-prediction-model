@@ -1,5 +1,5 @@
 {
-  "current_week": 10,
+  "current_week": 12,
   "weeks": [
     {
       "week": 1,
@@ -780,49 +780,49 @@
           {
             "division": "AFC East",
             "leader": "BUF",
-            "wins": 8,
+            "wins": 10,
             "losses": 1
           },
           {
             "division": "AFC North",
             "leader": "CIN",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "AFC South",
             "leader": "JAX",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "AFC West",
             "leader": "DEN",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "NFC East",
             "leader": "NYG",
-            "wins": 5,
+            "wins": 7,
             "losses": 3
           },
           {
             "division": "NFC North",
-            "leader": "DET",
-            "wins": 7,
+            "leader": "CHI",
+            "wins": 9,
             "losses": 2
           },
           {
             "division": "NFC South",
             "leader": "CAR",
-            "wins": 4,
+            "wins": 6,
             "losses": 5
           },
           {
             "division": "NFC West",
             "leader": "SF",
-            "wins": 8,
+            "wins": 10,
             "losses": 1
           }
         ],
@@ -1613,49 +1613,49 @@
           {
             "division": "AFC East",
             "leader": "BUF",
-            "wins": 8,
+            "wins": 10,
             "losses": 1
           },
           {
             "division": "AFC North",
             "leader": "CIN",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "AFC South",
             "leader": "JAX",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "AFC West",
             "leader": "DEN",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "NFC East",
             "leader": "NYG",
-            "wins": 5,
+            "wins": 7,
             "losses": 3
           },
           {
             "division": "NFC North",
-            "leader": "DET",
-            "wins": 7,
+            "leader": "CHI",
+            "wins": 9,
             "losses": 2
           },
           {
             "division": "NFC South",
             "leader": "CAR",
-            "wins": 4,
+            "wins": 6,
             "losses": 5
           },
           {
             "division": "NFC West",
             "leader": "SF",
-            "wins": 8,
+            "wins": 10,
             "losses": 1
           }
         ],
@@ -2446,49 +2446,49 @@
           {
             "division": "AFC East",
             "leader": "BUF",
-            "wins": 8,
+            "wins": 10,
             "losses": 1
           },
           {
             "division": "AFC North",
             "leader": "CIN",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "AFC South",
             "leader": "JAX",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "AFC West",
             "leader": "DEN",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "NFC East",
             "leader": "NYG",
-            "wins": 5,
+            "wins": 7,
             "losses": 3
           },
           {
             "division": "NFC North",
-            "leader": "DET",
-            "wins": 7,
+            "leader": "CHI",
+            "wins": 9,
             "losses": 2
           },
           {
             "division": "NFC South",
             "leader": "CAR",
-            "wins": 4,
+            "wins": 6,
             "losses": 5
           },
           {
             "division": "NFC West",
             "leader": "SF",
-            "wins": 8,
+            "wins": 10,
             "losses": 1
           }
         ],
@@ -3258,49 +3258,49 @@
           {
             "division": "AFC East",
             "leader": "BUF",
-            "wins": 8,
+            "wins": 10,
             "losses": 1
           },
           {
             "division": "AFC North",
             "leader": "CIN",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "AFC South",
             "leader": "JAX",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "AFC West",
             "leader": "DEN",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "NFC East",
             "leader": "NYG",
-            "wins": 5,
+            "wins": 7,
             "losses": 3
           },
           {
             "division": "NFC North",
-            "leader": "DET",
-            "wins": 7,
+            "leader": "CHI",
+            "wins": 9,
             "losses": 2
           },
           {
             "division": "NFC South",
             "leader": "CAR",
-            "wins": 4,
+            "wins": 6,
             "losses": 5
           },
           {
             "division": "NFC West",
             "leader": "SF",
-            "wins": 8,
+            "wins": 10,
             "losses": 1
           }
         ],
@@ -4036,49 +4036,49 @@
           {
             "division": "AFC East",
             "leader": "BUF",
-            "wins": 8,
+            "wins": 10,
             "losses": 1
           },
           {
             "division": "AFC North",
             "leader": "CIN",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "AFC South",
             "leader": "JAX",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "AFC West",
             "leader": "DEN",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "NFC East",
             "leader": "NYG",
-            "wins": 5,
+            "wins": 7,
             "losses": 3
           },
           {
             "division": "NFC North",
-            "leader": "DET",
-            "wins": 7,
+            "leader": "CHI",
+            "wins": 9,
             "losses": 2
           },
           {
             "division": "NFC South",
             "leader": "CAR",
-            "wins": 4,
+            "wins": 6,
             "losses": 5
           },
           {
             "division": "NFC West",
             "leader": "SF",
-            "wins": 8,
+            "wins": 10,
             "losses": 1
           }
         ],
@@ -4801,49 +4801,49 @@
           {
             "division": "AFC East",
             "leader": "BUF",
-            "wins": 8,
+            "wins": 10,
             "losses": 1
           },
           {
             "division": "AFC North",
             "leader": "CIN",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "AFC South",
             "leader": "JAX",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "AFC West",
             "leader": "DEN",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "NFC East",
             "leader": "NYG",
-            "wins": 5,
+            "wins": 7,
             "losses": 3
           },
           {
             "division": "NFC North",
-            "leader": "DET",
-            "wins": 7,
+            "leader": "CHI",
+            "wins": 9,
             "losses": 2
           },
           {
             "division": "NFC South",
             "leader": "CAR",
-            "wins": 4,
+            "wins": 6,
             "losses": 5
           },
           {
             "division": "NFC West",
             "leader": "SF",
-            "wins": 8,
+            "wins": 10,
             "losses": 1
           }
         ],
@@ -5566,49 +5566,49 @@
           {
             "division": "AFC East",
             "leader": "BUF",
-            "wins": 8,
+            "wins": 10,
             "losses": 1
           },
           {
             "division": "AFC North",
             "leader": "CIN",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "AFC South",
             "leader": "JAX",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "AFC West",
             "leader": "DEN",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "NFC East",
             "leader": "NYG",
-            "wins": 5,
+            "wins": 7,
             "losses": 3
           },
           {
             "division": "NFC North",
-            "leader": "DET",
-            "wins": 7,
+            "leader": "CHI",
+            "wins": 9,
             "losses": 2
           },
           {
             "division": "NFC South",
             "leader": "CAR",
-            "wins": 4,
+            "wins": 6,
             "losses": 5
           },
           {
             "division": "NFC West",
             "leader": "SF",
-            "wins": 8,
+            "wins": 10,
             "losses": 1
           }
         ],
@@ -6352,49 +6352,49 @@
           {
             "division": "AFC East",
             "leader": "BUF",
-            "wins": 8,
+            "wins": 10,
             "losses": 1
           },
           {
             "division": "AFC North",
             "leader": "CIN",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "AFC South",
             "leader": "JAX",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "AFC West",
             "leader": "DEN",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "NFC East",
             "leader": "NYG",
-            "wins": 5,
+            "wins": 7,
             "losses": 3
           },
           {
             "division": "NFC North",
-            "leader": "DET",
-            "wins": 7,
+            "leader": "CHI",
+            "wins": 9,
             "losses": 2
           },
           {
             "division": "NFC South",
             "leader": "CAR",
-            "wins": 4,
+            "wins": 6,
             "losses": 5
           },
           {
             "division": "NFC West",
             "leader": "SF",
-            "wins": 8,
+            "wins": 10,
             "losses": 1
           }
         ],
@@ -7119,49 +7119,49 @@
           {
             "division": "AFC East",
             "leader": "BUF",
-            "wins": 8,
+            "wins": 10,
             "losses": 1
           },
           {
             "division": "AFC North",
             "leader": "CIN",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "AFC South",
             "leader": "JAX",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "AFC West",
             "leader": "DEN",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "NFC East",
             "leader": "NYG",
-            "wins": 5,
+            "wins": 7,
             "losses": 3
           },
           {
             "division": "NFC North",
-            "leader": "DET",
-            "wins": 7,
+            "leader": "CHI",
+            "wins": 9,
             "losses": 2
           },
           {
             "division": "NFC South",
             "leader": "CAR",
-            "wins": 4,
+            "wins": 6,
             "losses": 5
           },
           {
             "division": "NFC West",
             "leader": "SF",
-            "wins": 8,
+            "wins": 10,
             "losses": 1
           }
         ],
@@ -7863,49 +7863,49 @@
           {
             "division": "AFC East",
             "leader": "BUF",
-            "wins": 8,
+            "wins": 10,
             "losses": 1
           },
           {
             "division": "AFC North",
             "leader": "CIN",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "AFC South",
             "leader": "JAX",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "AFC West",
             "leader": "DEN",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "NFC East",
             "leader": "NYG",
-            "wins": 5,
+            "wins": 7,
             "losses": 3
           },
           {
             "division": "NFC North",
-            "leader": "DET",
-            "wins": 7,
+            "leader": "CHI",
+            "wins": 9,
             "losses": 2
           },
           {
             "division": "NFC South",
             "leader": "CAR",
-            "wins": 4,
+            "wins": 6,
             "losses": 5
           },
           {
             "division": "NFC West",
             "leader": "SF",
-            "wins": 8,
+            "wins": 10,
             "losses": 1
           }
         ],
@@ -7919,9 +7919,305 @@
     },
     {
       "week": 11,
-      "is_completed": false,
-      "this_week": null,
-      "top_performers": null,
+      "is_completed": true,
+      "this_week": {
+        "total_games": 13,
+        "correct_predictions": 9,
+        "accuracy_pct": 69.2,
+        "mean_spread_error": 9.44,
+        "games": [
+          {
+            "week": 11,
+            "home_team": "HOU",
+            "away_team": "IND",
+            "home_score": 26,
+            "away_score": 3,
+            "predicted_winner": "HOU",
+            "actual_winner": "HOU",
+            "prediction_correct": true,
+            "predicted_spread": 6.5,
+            "actual_spread": 23.0,
+            "vegas_spread": 12.5
+          },
+          {
+            "week": 11,
+            "home_team": "BUF",
+            "away_team": "MIA",
+            "home_score": 26,
+            "away_score": 9,
+            "predicted_winner": "BUF",
+            "actual_winner": "BUF",
+            "prediction_correct": true,
+            "predicted_spread": 10.4,
+            "actual_spread": 17.0,
+            "vegas_spread": 16.5
+          },
+          {
+            "week": 11,
+            "home_team": "CAR",
+            "away_team": "BAL",
+            "home_score": 35,
+            "away_score": 33,
+            "predicted_winner": "CAR",
+            "actual_winner": "CAR",
+            "prediction_correct": true,
+            "predicted_spread": 4.0,
+            "actual_spread": 2.0,
+            "vegas_spread": 2.5
+          },
+          {
+            "week": 11,
+            "home_team": "CHI",
+            "away_team": "NO",
+            "home_score": 21,
+            "away_score": 13,
+            "predicted_winner": "CHI",
+            "actual_winner": "CHI",
+            "prediction_correct": true,
+            "predicted_spread": 7.8,
+            "actual_spread": 8.0,
+            "vegas_spread": 11.5
+          },
+          {
+            "week": 11,
+            "home_team": "DAL",
+            "away_team": "TEN",
+            "home_score": 51,
+            "away_score": 30,
+            "predicted_winner": "DAL",
+            "actual_winner": "DAL",
+            "prediction_correct": true,
+            "predicted_spread": 4.8,
+            "actual_spread": 21.0,
+            "vegas_spread": 8.5
+          },
+          {
+            "week": 11,
+            "home_team": "DET",
+            "away_team": "TB",
+            "home_score": 31,
+            "away_score": 21,
+            "predicted_winner": "DET",
+            "actual_winner": "DET",
+            "prediction_correct": true,
+            "predicted_spread": 3.6,
+            "actual_spread": 10.0,
+            "vegas_spread": 6.5
+          },
+          {
+            "week": 11,
+            "home_team": "KC",
+            "away_team": "ARI",
+            "home_score": 34,
+            "away_score": 7,
+            "predicted_winner": "KC",
+            "actual_winner": "KC",
+            "prediction_correct": true,
+            "predicted_spread": 10.8,
+            "actual_spread": 27.0,
+            "vegas_spread": 16.5
+          },
+          {
+            "week": 11,
+            "home_team": "NYG",
+            "away_team": "JAX",
+            "home_score": 23,
+            "away_score": 18,
+            "predicted_winner": "JAX",
+            "actual_winner": "NYG",
+            "prediction_correct": false,
+            "predicted_spread": -6.1,
+            "actual_spread": 5.0,
+            "vegas_spread": -6.0
+          },
+          {
+            "week": 11,
+            "home_team": "LAC",
+            "away_team": "NYJ",
+            "home_score": 24,
+            "away_score": 27,
+            "predicted_winner": "LAC",
+            "actual_winner": "NYJ",
+            "prediction_correct": false,
+            "predicted_spread": 1.8,
+            "actual_spread": -3.0,
+            "vegas_spread": 3.5
+          },
+          {
+            "week": 11,
+            "home_team": "DEN",
+            "away_team": "LV",
+            "home_score": 38,
+            "away_score": 24,
+            "predicted_winner": "DEN",
+            "actual_winner": "DEN",
+            "prediction_correct": true,
+            "predicted_spread": 6.7,
+            "actual_spread": 14.0,
+            "vegas_spread": 10.0
+          },
+          {
+            "week": 11,
+            "home_team": "PHI",
+            "away_team": "PIT",
+            "home_score": 19,
+            "away_score": 16,
+            "predicted_winner": "PIT",
+            "actual_winner": "PHI",
+            "prediction_correct": false,
+            "predicted_spread": -3.5,
+            "actual_spread": 3.0,
+            "vegas_spread": -4.5
+          },
+          {
+            "week": 11,
+            "home_team": "SF",
+            "away_team": "MIN",
+            "home_score": 35,
+            "away_score": 10,
+            "predicted_winner": "SF",
+            "actual_winner": "SF",
+            "prediction_correct": true,
+            "predicted_spread": 2.1,
+            "actual_spread": 25.0,
+            "vegas_spread": 3.0
+          },
+          {
+            "week": 11,
+            "home_team": "WAS",
+            "away_team": "CIN",
+            "home_score": 22,
+            "away_score": 20,
+            "predicted_winner": "CIN",
+            "actual_winner": "WAS",
+            "prediction_correct": false,
+            "predicted_spread": -4.2,
+            "actual_spread": 2.0,
+            "vegas_spread": null
+          }
+        ],
+        "biggest_surprises": [
+          {
+            "home_team": "NYG",
+            "away_team": "JAX",
+            "home_score": 23,
+            "away_score": 18,
+            "predicted_winner": "JAX",
+            "actual_winner": "NYG",
+            "prediction_confidence": "68% JAX",
+            "actual_spread": 5.0,
+            "surprise_score": 11.1
+          },
+          {
+            "home_team": "PHI",
+            "away_team": "PIT",
+            "home_score": 19,
+            "away_score": 16,
+            "predicted_winner": "PIT",
+            "actual_winner": "PHI",
+            "prediction_confidence": "61% PIT",
+            "actual_spread": 3.0,
+            "surprise_score": 6.5
+          },
+          {
+            "home_team": "WAS",
+            "away_team": "CIN",
+            "home_score": 22,
+            "away_score": 20,
+            "predicted_winner": "CIN",
+            "actual_winner": "WAS",
+            "prediction_confidence": "63% CIN",
+            "actual_spread": 2.0,
+            "surprise_score": 6.2
+          }
+        ]
+      },
+      "top_performers": {
+        "best": [
+          {
+            "player_name": "Jack Bech",
+            "position": "WR",
+            "team": "LV",
+            "projected_ppr": 4.1,
+            "actual_ppr": 22.8,
+            "difference": 18.7
+          },
+          {
+            "player_name": "CeeDee Lamb",
+            "position": "WR",
+            "team": "DAL",
+            "projected_ppr": 13.6,
+            "actual_ppr": 30.2,
+            "difference": 16.6
+          },
+          {
+            "player_name": "Dak Prescott",
+            "position": "QB",
+            "team": "DAL",
+            "projected_ppr": 19.8,
+            "actual_ppr": 35.9,
+            "difference": 16.1
+          },
+          {
+            "player_name": "Travis Kelce",
+            "position": "TE",
+            "team": "KC",
+            "projected_ppr": 10.9,
+            "actual_ppr": 25.4,
+            "difference": 14.5
+          },
+          {
+            "player_name": "DJ Moore",
+            "position": "WR",
+            "team": "CHI",
+            "projected_ppr": 8.9,
+            "actual_ppr": 23.1,
+            "difference": 14.2
+          }
+        ],
+        "worst": [
+          {
+            "player_name": "Kenneth Walker III",
+            "position": "RB",
+            "team": "KC",
+            "projected_ppr": 21.8,
+            "actual_ppr": 0.0,
+            "difference": -21.8
+          },
+          {
+            "player_name": "Brock Bowers",
+            "position": "TE",
+            "team": "LV",
+            "projected_ppr": 15.4,
+            "actual_ppr": 0.0,
+            "difference": -15.4
+          },
+          {
+            "player_name": "Courtland Sutton",
+            "position": "WR",
+            "team": "DEN",
+            "projected_ppr": 14.7,
+            "actual_ppr": 0.0,
+            "difference": -14.7
+          },
+          {
+            "player_name": "Wan'Dale Robinson",
+            "position": "WR",
+            "team": "NYG",
+            "projected_ppr": 13.6,
+            "actual_ppr": 0.0,
+            "difference": -13.6
+          },
+          {
+            "player_name": "A.J. Brown",
+            "position": "WR",
+            "team": "PHI",
+            "projected_ppr": 13.3,
+            "actual_ppr": 0.0,
+            "difference": -13.3
+          }
+        ]
+      },
       "next_week": {
         "week": 12,
         "games": [
@@ -7934,8 +8230,16 @@
             "win_prob_away": 0.351,
             "predicted_spread": 4.9,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Puka Nacua (WR)",
+                "Matthew Stafford (QB)",
+                "Davante Adams (WR)"
+              ],
+              "away": [
+                "Jordan Love (QB)",
+                "Romeo Doubs (WR)",
+                "Christian Watson (WR)"
+              ]
             }
           },
           {
@@ -7943,12 +8247,20 @@
             "home_team": "DET",
             "away_team": "CHI",
             "predicted_winner": "DET",
-            "win_prob_home": 0.563,
-            "win_prob_away": 0.437,
-            "predicted_spread": 2.1,
+            "win_prob_home": 0.586,
+            "win_prob_away": 0.414,
+            "predicted_spread": 2.8,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Amon-Ra St. Brown (WR)",
+                "Jared Goff (QB)",
+                "Jameson Williams (WR)"
+              ],
+              "away": [
+                "Caleb Williams (QB)",
+                "Rome Odunze (WR)",
+                "DJ Moore (WR)"
+              ]
             }
           },
           {
@@ -7956,12 +8268,20 @@
             "home_team": "DAL",
             "away_team": "PHI",
             "predicted_winner": "DAL",
-            "win_prob_home": 0.662,
-            "win_prob_away": 0.338,
-            "predicted_spread": 5.3,
+            "win_prob_home": 0.676,
+            "win_prob_away": 0.324,
+            "predicted_spread": 5.9,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Dak Prescott (QB)",
+                "George Pickens (WR)",
+                "CeeDee Lamb (WR)"
+              ],
+              "away": [
+                "DeVonta Smith (WR)",
+                "A.J. Brown (WR)",
+                "Jalen Hurts (QB)"
+              ]
             }
           },
           {
@@ -7969,25 +8289,41 @@
             "home_team": "BUF",
             "away_team": "KC",
             "predicted_winner": "BUF",
-            "win_prob_home": 0.596,
-            "win_prob_away": 0.404,
-            "predicted_spread": 3.1,
+            "win_prob_home": 0.572,
+            "win_prob_away": 0.428,
+            "predicted_spread": 2.3,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Josh Allen (QB)",
+                "Khalil Shakir (WR)",
+                "Keon Coleman (WR)"
+              ],
+              "away": [
+                "Patrick Mahomes (QB)",
+                "Rashee Rice (WR)",
+                "Marquise Brown (WR)"
+              ]
             }
           },
           {
             "week": 12,
             "home_team": "PIT",
             "away_team": "DEN",
-            "predicted_winner": "PIT",
-            "win_prob_home": 0.528,
-            "win_prob_away": 0.472,
-            "predicted_spread": 0.9,
+            "predicted_winner": "DEN",
+            "win_prob_home": 0.487,
+            "win_prob_away": 0.513,
+            "predicted_spread": -0.4,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Aaron Rodgers (QB)",
+                "DK Metcalf (WR)",
+                "Calvin Austin III (WR)"
+              ],
+              "away": [
+                "Courtland Sutton (WR)",
+                "Bo Nix (QB)",
+                "Troy Franklin (WR)"
+              ]
             }
           },
           {
@@ -7995,12 +8331,20 @@
             "home_team": "CIN",
             "away_team": "NO",
             "predicted_winner": "CIN",
-            "win_prob_home": 0.764,
-            "win_prob_away": 0.236,
-            "predicted_spread": 9.2,
+            "win_prob_home": 0.741,
+            "win_prob_away": 0.259,
+            "predicted_spread": 8.3,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Joe Burrow (QB)",
+                "Ja'Marr Chase (WR)",
+                "Tee Higgins (WR)"
+              ],
+              "away": [
+                "Tyler Shough (QB)",
+                "Chris Olave (WR)",
+                "Devaughn Vele (WR)"
+              ]
             }
           },
           {
@@ -8008,12 +8352,20 @@
             "home_team": "CLE",
             "away_team": "LV",
             "predicted_winner": "CLE",
-            "win_prob_home": 0.59,
-            "win_prob_away": 0.41,
-            "predicted_spread": 2.9,
+            "win_prob_home": 0.604,
+            "win_prob_away": 0.396,
+            "predicted_spread": 3.4,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Jerry Jeudy (WR)",
+                "Cedric Tillman (WR)",
+                "Jamari Thrash (WR)"
+              ],
+              "away": [
+                "Tre Tucker (WR)",
+                "Tyler Lockett (WR)",
+                "Dont'e Thornton Jr. (WR)"
+              ]
             }
           },
           {
@@ -8021,12 +8373,20 @@
             "home_team": "HOU",
             "away_team": "BAL",
             "predicted_winner": "HOU",
-            "win_prob_home": 0.701,
-            "win_prob_away": 0.299,
-            "predicted_spread": 6.8,
+            "win_prob_home": 0.73,
+            "win_prob_away": 0.27,
+            "predicted_spread": 7.8,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "C.J. Stroud (QB)",
+                "Nico Collins (WR)",
+                "Jayden Higgins (WR)"
+              ],
+              "away": [
+                "Zay Flowers (WR)",
+                "Jacoby Brissett (QB)",
+                "Lamar Jackson (QB)"
+              ]
             }
           },
           {
@@ -8034,12 +8394,20 @@
             "home_team": "IND",
             "away_team": "NYG",
             "predicted_winner": "NYG",
-            "win_prob_home": 0.469,
-            "win_prob_away": 0.531,
-            "predicted_spread": -1.0,
+            "win_prob_home": 0.39,
+            "win_prob_away": 0.61,
+            "predicted_spread": -3.5,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Alec Pierce (WR)",
+                "Michael Pittman (WR)",
+                "Josh Downs (WR)"
+              ],
+              "away": [
+                "Wan'Dale Robinson (WR)",
+                "Jameis Winston (QB)",
+                "Darius Slayton (WR)"
+              ]
             }
           },
           {
@@ -8047,12 +8415,20 @@
             "home_team": "MIA",
             "away_team": "NYJ",
             "predicted_winner": "MIA",
-            "win_prob_home": 0.592,
-            "win_prob_away": 0.408,
-            "predicted_spread": 3.0,
+            "win_prob_home": 0.574,
+            "win_prob_away": 0.426,
+            "predicted_spread": 2.4,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Jaylen Waddle (WR)",
+                "Tyreek Hill (WR)",
+                "Malik Washington (WR)"
+              ],
+              "away": [
+                "Geno Smith (QB)",
+                "Adonai Mitchell (WR)",
+                "Garrett Wilson (WR)"
+              ]
             }
           },
           {
@@ -8060,12 +8436,20 @@
             "home_team": "MIN",
             "away_team": "ATL",
             "predicted_winner": "MIN",
-            "win_prob_home": 0.735,
-            "win_prob_away": 0.265,
-            "predicted_spread": 8.0,
+            "win_prob_home": 0.684,
+            "win_prob_away": 0.316,
+            "predicted_spread": 6.1,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Kirk Cousins (QB)",
+                "Justin Jefferson (WR)",
+                "Jordan Addison (WR)"
+              ],
+              "away": [
+                "Drake London (WR)",
+                "Michael Penix Jr. (QB)",
+                "Darnell Mooney (WR)"
+              ]
             }
           },
           {
@@ -8073,12 +8457,20 @@
             "home_team": "JAX",
             "away_team": "TEN",
             "predicted_winner": "JAX",
-            "win_prob_home": 0.833,
-            "win_prob_away": 0.167,
-            "predicted_spread": 12.3,
+            "win_prob_home": 0.834,
+            "win_prob_away": 0.166,
+            "predicted_spread": 12.4,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Trevor Lawrence (QB)",
+                "Jakobi Meyers (WR)",
+                "Parker Washington (WR)"
+              ],
+              "away": [
+                "Cam Ward (QB)",
+                "Chimere Dike (WR)",
+                "Van Jefferson (WR)"
+              ]
             }
           },
           {
@@ -8086,12 +8478,20 @@
             "home_team": "ARI",
             "away_team": "WAS",
             "predicted_winner": "WAS",
-            "win_prob_home": 0.415,
-            "win_prob_away": 0.585,
-            "predicted_spread": -2.7,
+            "win_prob_home": 0.354,
+            "win_prob_away": 0.645,
+            "predicted_spread": -4.7,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Michael Wilson (WR)",
+                "Marvin Harrison Jr. (WR)",
+                "Greg Dortch (WR)"
+              ],
+              "away": [
+                "Jayden Daniels (QB)",
+                "Deebo Samuel Sr. (WR)",
+                "Terry McLaurin (WR)"
+              ]
             }
           },
           {
@@ -8099,12 +8499,20 @@
             "home_team": "SF",
             "away_team": "SEA",
             "predicted_winner": "SF",
-            "win_prob_home": 0.578,
-            "win_prob_away": 0.422,
-            "predicted_spread": 2.5,
+            "win_prob_home": 0.636,
+            "win_prob_away": 0.364,
+            "predicted_spread": 4.5,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Brock Purdy (QB)",
+                "Jauan Jennings (WR)",
+                "Ricky Pearsall (WR)"
+              ],
+              "away": [
+                "Jaxon Smith-Njigba (WR)",
+                "Rashid Shaheed (WR)",
+                "Cooper Kupp (WR)"
+              ]
             }
           },
           {
@@ -8112,12 +8520,20 @@
             "home_team": "LAC",
             "away_team": "NE",
             "predicted_winner": "NE",
-            "win_prob_home": 0.449,
-            "win_prob_away": 0.551,
-            "predicted_spread": -1.6,
+            "win_prob_home": 0.442,
+            "win_prob_away": 0.558,
+            "predicted_spread": -1.8,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Justin Herbert (QB)",
+                "Ladd McConkey (WR)",
+                "Keenan Allen (WR)"
+              ],
+              "away": [
+                "Drake Maye (QB)",
+                "Stefon Diggs (WR)",
+                "Mack Hollins (WR)"
+              ]
             }
           },
           {
@@ -8125,16 +8541,115 @@
             "home_team": "TB",
             "away_team": "CAR",
             "predicted_winner": "TB",
-            "win_prob_home": 0.678,
-            "win_prob_away": 0.322,
-            "predicted_spread": 5.9,
+            "win_prob_home": 0.664,
+            "win_prob_away": 0.336,
+            "predicted_spread": 5.4,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Emeka Egbuka (WR)",
+                "Mike Evans (WR)",
+                "Baker Mayfield (QB)"
+              ],
+              "away": [
+                "Bryce Young (QB)",
+                "Tetairoa McMillan (WR)",
+                "Jalen Coker (WR)"
+              ]
             }
           }
         ],
-        "top_fantasy_plays": []
+        "top_fantasy_plays": [
+          {
+            "player_name": "Jahmyr Gibbs",
+            "position": "RB",
+            "team": "DET",
+            "opponent": "CHI",
+            "projected_ppr": 28.5,
+            "matchup_quality": "neutral",
+            "injury_status": "healthy"
+          },
+          {
+            "player_name": "Joe Burrow",
+            "position": "QB",
+            "team": "CIN",
+            "opponent": "NO",
+            "projected_ppr": 25.4,
+            "matchup_quality": "neutral",
+            "injury_status": "healthy"
+          },
+          {
+            "player_name": "Josh Allen",
+            "position": "QB",
+            "team": "BUF",
+            "opponent": "KC",
+            "projected_ppr": 23.4,
+            "matchup_quality": "neutral",
+            "injury_status": "healthy"
+          },
+          {
+            "player_name": "Christian McCaffrey",
+            "position": "RB",
+            "team": "SF",
+            "opponent": "SEA",
+            "projected_ppr": 22.7,
+            "matchup_quality": "neutral",
+            "injury_status": "healthy"
+          },
+          {
+            "player_name": "Brock Purdy",
+            "position": "QB",
+            "team": "SF",
+            "opponent": "SEA",
+            "projected_ppr": 22.1,
+            "matchup_quality": "neutral",
+            "injury_status": "healthy"
+          },
+          {
+            "player_name": "Jaxon Smith-Njigba",
+            "position": "WR",
+            "team": "SEA",
+            "opponent": "SF",
+            "projected_ppr": 22.0,
+            "matchup_quality": "neutral",
+            "injury_status": "healthy"
+          },
+          {
+            "player_name": "Puka Nacua",
+            "position": "WR",
+            "team": "LA",
+            "opponent": "GB",
+            "projected_ppr": 21.8,
+            "matchup_quality": "neutral",
+            "injury_status": "healthy"
+          },
+          {
+            "player_name": "Dak Prescott",
+            "position": "QB",
+            "team": "DAL",
+            "opponent": "PHI",
+            "projected_ppr": 21.2,
+            "matchup_quality": "neutral",
+            "injury_status": "healthy"
+          },
+          {
+            "player_name": "C.J. Stroud",
+            "position": "QB",
+            "team": "HOU",
+            "opponent": "BAL",
+            "projected_ppr": 20.7,
+            "matchup_quality": "neutral",
+            "injury_status": "healthy"
+          },
+          {
+            "player_name": "Chuba Hubbard",
+            "position": "RB",
+            "team": "CAR",
+            "opponent": "TB",
+            "projected_ppr": 20.5,
+            "matchup_quality": "neutral",
+            "injury_status": "healthy"
+          }
+        ]
       },
       "season_context": {
         "week": 11,
@@ -8142,49 +8657,49 @@
           {
             "division": "AFC East",
             "leader": "BUF",
-            "wins": 8,
+            "wins": 10,
             "losses": 1
           },
           {
             "division": "AFC North",
             "leader": "CIN",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "AFC South",
             "leader": "JAX",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "AFC West",
             "leader": "DEN",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "NFC East",
             "leader": "NYG",
-            "wins": 5,
+            "wins": 7,
             "losses": 3
           },
           {
             "division": "NFC North",
-            "leader": "DET",
-            "wins": 7,
+            "leader": "CHI",
+            "wins": 9,
             "losses": 2
           },
           {
             "division": "NFC South",
             "leader": "CAR",
-            "wins": 4,
+            "wins": 6,
             "losses": 5
           },
           {
             "division": "NFC West",
             "leader": "SF",
-            "wins": 8,
+            "wins": 10,
             "losses": 1
           }
         ],
@@ -8198,9 +8713,344 @@
     },
     {
       "week": 12,
-      "is_completed": false,
-      "this_week": null,
-      "top_performers": null,
+      "is_completed": true,
+      "this_week": {
+        "total_games": 16,
+        "correct_predictions": 10,
+        "accuracy_pct": 62.5,
+        "mean_spread_error": 8.59,
+        "games": [
+          {
+            "week": 12,
+            "home_team": "LA",
+            "away_team": "GB",
+            "home_score": 26,
+            "away_score": 13,
+            "predicted_winner": "LA",
+            "actual_winner": "LA",
+            "prediction_correct": true,
+            "predicted_spread": 4.9,
+            "actual_spread": 13.0,
+            "vegas_spread": null
+          },
+          {
+            "week": 12,
+            "home_team": "DET",
+            "away_team": "CHI",
+            "home_score": 35,
+            "away_score": 39,
+            "predicted_winner": "DET",
+            "actual_winner": "CHI",
+            "prediction_correct": false,
+            "predicted_spread": 2.8,
+            "actual_spread": -4.0,
+            "vegas_spread": null
+          },
+          {
+            "week": 12,
+            "home_team": "DAL",
+            "away_team": "PHI",
+            "home_score": 38,
+            "away_score": 39,
+            "predicted_winner": "DAL",
+            "actual_winner": "PHI",
+            "prediction_correct": false,
+            "predicted_spread": 5.9,
+            "actual_spread": -1.0,
+            "vegas_spread": null
+          },
+          {
+            "week": 12,
+            "home_team": "BUF",
+            "away_team": "KC",
+            "home_score": 13,
+            "away_score": 10,
+            "predicted_winner": "BUF",
+            "actual_winner": "BUF",
+            "prediction_correct": true,
+            "predicted_spread": 2.3,
+            "actual_spread": 3.0,
+            "vegas_spread": null
+          },
+          {
+            "week": 12,
+            "home_team": "PIT",
+            "away_team": "DEN",
+            "home_score": 27,
+            "away_score": 5,
+            "predicted_winner": "DEN",
+            "actual_winner": "PIT",
+            "prediction_correct": false,
+            "predicted_spread": -0.4,
+            "actual_spread": 22.0,
+            "vegas_spread": null
+          },
+          {
+            "week": 12,
+            "home_team": "CIN",
+            "away_team": "NO",
+            "home_score": 19,
+            "away_score": 9,
+            "predicted_winner": "CIN",
+            "actual_winner": "CIN",
+            "prediction_correct": true,
+            "predicted_spread": 8.3,
+            "actual_spread": 10.0,
+            "vegas_spread": null
+          },
+          {
+            "week": 12,
+            "home_team": "CLE",
+            "away_team": "LV",
+            "home_score": 13,
+            "away_score": 16,
+            "predicted_winner": "CLE",
+            "actual_winner": "LV",
+            "prediction_correct": false,
+            "predicted_spread": 3.4,
+            "actual_spread": -3.0,
+            "vegas_spread": null
+          },
+          {
+            "week": 12,
+            "home_team": "HOU",
+            "away_team": "BAL",
+            "home_score": 26,
+            "away_score": 23,
+            "predicted_winner": "HOU",
+            "actual_winner": "HOU",
+            "prediction_correct": true,
+            "predicted_spread": 7.8,
+            "actual_spread": 3.0,
+            "vegas_spread": null
+          },
+          {
+            "week": 12,
+            "home_team": "IND",
+            "away_team": "NYG",
+            "home_score": 30,
+            "away_score": 34,
+            "predicted_winner": "NYG",
+            "actual_winner": "NYG",
+            "prediction_correct": true,
+            "predicted_spread": -3.5,
+            "actual_spread": -4.0,
+            "vegas_spread": null
+          },
+          {
+            "week": 12,
+            "home_team": "MIA",
+            "away_team": "NYJ",
+            "home_score": 12,
+            "away_score": 23,
+            "predicted_winner": "MIA",
+            "actual_winner": "NYJ",
+            "prediction_correct": false,
+            "predicted_spread": 2.4,
+            "actual_spread": -11.0,
+            "vegas_spread": null
+          },
+          {
+            "week": 12,
+            "home_team": "MIN",
+            "away_team": "ATL",
+            "home_score": 28,
+            "away_score": 14,
+            "predicted_winner": "MIN",
+            "actual_winner": "MIN",
+            "prediction_correct": true,
+            "predicted_spread": 6.1,
+            "actual_spread": 14.0,
+            "vegas_spread": null
+          },
+          {
+            "week": 12,
+            "home_team": "JAX",
+            "away_team": "TEN",
+            "home_score": 37,
+            "away_score": 20,
+            "predicted_winner": "JAX",
+            "actual_winner": "JAX",
+            "prediction_correct": true,
+            "predicted_spread": 12.4,
+            "actual_spread": 17.0,
+            "vegas_spread": null
+          },
+          {
+            "week": 12,
+            "home_team": "ARI",
+            "away_team": "WAS",
+            "home_score": 17,
+            "away_score": 27,
+            "predicted_winner": "WAS",
+            "actual_winner": "WAS",
+            "prediction_correct": true,
+            "predicted_spread": -4.7,
+            "actual_spread": -10.0,
+            "vegas_spread": null
+          },
+          {
+            "week": 12,
+            "home_team": "SF",
+            "away_team": "SEA",
+            "home_score": 20,
+            "away_score": 17,
+            "predicted_winner": "SF",
+            "actual_winner": "SF",
+            "prediction_correct": true,
+            "predicted_spread": 4.5,
+            "actual_spread": 3.0,
+            "vegas_spread": null
+          },
+          {
+            "week": 12,
+            "home_team": "LAC",
+            "away_team": "NE",
+            "home_score": 10,
+            "away_score": 35,
+            "predicted_winner": "NE",
+            "actual_winner": "NE",
+            "prediction_correct": true,
+            "predicted_spread": -1.8,
+            "actual_spread": -25.0,
+            "vegas_spread": null
+          },
+          {
+            "week": 12,
+            "home_team": "TB",
+            "away_team": "CAR",
+            "home_score": 20,
+            "away_score": 38,
+            "predicted_winner": "TB",
+            "actual_winner": "CAR",
+            "prediction_correct": false,
+            "predicted_spread": 5.4,
+            "actual_spread": -18.0,
+            "vegas_spread": null
+          }
+        ],
+        "biggest_surprises": [
+          {
+            "home_team": "TB",
+            "away_team": "CAR",
+            "home_score": 20,
+            "away_score": 38,
+            "predicted_winner": "TB",
+            "actual_winner": "CAR",
+            "prediction_confidence": "66% TB",
+            "actual_spread": -18.0,
+            "surprise_score": 23.4
+          },
+          {
+            "home_team": "PIT",
+            "away_team": "DEN",
+            "home_score": 27,
+            "away_score": 5,
+            "predicted_winner": "DEN",
+            "actual_winner": "PIT",
+            "prediction_confidence": "51% DEN",
+            "actual_spread": 22.0,
+            "surprise_score": 22.4
+          },
+          {
+            "home_team": "MIA",
+            "away_team": "NYJ",
+            "home_score": 12,
+            "away_score": 23,
+            "predicted_winner": "MIA",
+            "actual_winner": "NYJ",
+            "prediction_confidence": "57% MIA",
+            "actual_spread": -11.0,
+            "surprise_score": 13.4
+          }
+        ]
+      },
+      "top_performers": {
+        "best": [
+          {
+            "player_name": "Rhamondre Stevenson",
+            "position": "RB",
+            "team": "NE",
+            "projected_ppr": 11.7,
+            "actual_ppr": 42.0,
+            "difference": 30.3
+          },
+          {
+            "player_name": "DeVonta Smith",
+            "position": "WR",
+            "team": "PHI",
+            "projected_ppr": 14.8,
+            "actual_ppr": 43.0,
+            "difference": 28.2
+          },
+          {
+            "player_name": "Chuba Hubbard",
+            "position": "RB",
+            "team": "CAR",
+            "projected_ppr": 20.5,
+            "actual_ppr": 44.0,
+            "difference": 23.5
+          },
+          {
+            "player_name": "Jalen Coker",
+            "position": "WR",
+            "team": "CAR",
+            "projected_ppr": 6.7,
+            "actual_ppr": 28.2,
+            "difference": 21.5
+          },
+          {
+            "player_name": "Jahmyr Gibbs",
+            "position": "RB",
+            "team": "DET",
+            "projected_ppr": 28.5,
+            "actual_ppr": 48.2,
+            "difference": 19.7
+          }
+        ],
+        "worst": [
+          {
+            "player_name": "Brock Purdy",
+            "position": "QB",
+            "team": "SF",
+            "projected_ppr": 22.1,
+            "actual_ppr": 0.0,
+            "difference": -22.1
+          },
+          {
+            "player_name": "Puka Nacua",
+            "position": "WR",
+            "team": "LA",
+            "projected_ppr": 21.8,
+            "actual_ppr": 0.0,
+            "difference": -21.8
+          },
+          {
+            "player_name": "Josh Allen",
+            "position": "QB",
+            "team": "BUF",
+            "projected_ppr": 23.4,
+            "actual_ppr": 3.5,
+            "difference": -19.9
+          },
+          {
+            "player_name": "Kenneth Walker III",
+            "position": "RB",
+            "team": "KC",
+            "projected_ppr": 19.6,
+            "actual_ppr": 0.0,
+            "difference": -19.6
+          },
+          {
+            "player_name": "Drake Maye",
+            "position": "QB",
+            "team": "NE",
+            "projected_ppr": 18.4,
+            "actual_ppr": 0.0,
+            "difference": -18.4
+          }
+        ]
+      },
       "next_week": {
         "week": 13,
         "games": [
@@ -8209,12 +9059,20 @@
             "home_team": "LA",
             "away_team": "KC",
             "predicted_winner": "LA",
-            "win_prob_home": 0.55,
-            "win_prob_away": 0.45,
-            "predicted_spread": 1.6,
+            "win_prob_home": 0.544,
+            "win_prob_away": 0.456,
+            "predicted_spread": 1.4,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Puka Nacua (WR)",
+                "Matthew Stafford (QB)",
+                "Davante Adams (WR)"
+              ],
+              "away": [
+                "Patrick Mahomes (QB)",
+                "Rashee Rice (WR)",
+                "Marquise Brown (WR)"
+              ]
             }
           },
           {
@@ -8222,25 +9080,41 @@
             "home_team": "ATL",
             "away_team": "DET",
             "predicted_winner": "DET",
-            "win_prob_home": 0.339,
-            "win_prob_away": 0.661,
-            "predicted_spread": -5.3,
+            "win_prob_home": 0.31,
+            "win_prob_away": 0.69,
+            "predicted_spread": -6.3,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Drake London (WR)",
+                "Michael Penix Jr. (QB)",
+                "Darnell Mooney (WR)"
+              ],
+              "away": [
+                "Amon-Ra St. Brown (WR)",
+                "Jared Goff (QB)",
+                "Jameson Williams (WR)"
+              ]
             }
           },
           {
             "week": 13,
             "home_team": "CHI",
             "away_team": "JAX",
-            "predicted_winner": "JAX",
-            "win_prob_home": 0.453,
-            "win_prob_away": 0.547,
-            "predicted_spread": -1.5,
+            "predicted_winner": "CHI",
+            "win_prob_home": 0.51,
+            "win_prob_away": 0.49,
+            "predicted_spread": 0.3,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Caleb Williams (QB)",
+                "Rome Odunze (WR)",
+                "DJ Moore (WR)"
+              ],
+              "away": [
+                "Trevor Lawrence (QB)",
+                "Jakobi Meyers (WR)",
+                "Parker Washington (WR)"
+              ]
             }
           },
           {
@@ -8248,12 +9122,20 @@
             "home_team": "CLE",
             "away_team": "CIN",
             "predicted_winner": "CIN",
-            "win_prob_home": 0.34,
-            "win_prob_away": 0.66,
-            "predicted_spread": -5.2,
+            "win_prob_home": 0.35,
+            "win_prob_away": 0.65,
+            "predicted_spread": -4.9,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Jerry Jeudy (WR)",
+                "Cedric Tillman (WR)",
+                "Jamari Thrash (WR)"
+              ],
+              "away": [
+                "Joe Burrow (QB)",
+                "Ja'Marr Chase (WR)",
+                "Tee Higgins (WR)"
+              ]
             }
           },
           {
@@ -8261,12 +9143,20 @@
             "home_team": "NO",
             "away_team": "GB",
             "predicted_winner": "GB",
-            "win_prob_home": 0.466,
-            "win_prob_away": 0.534,
-            "predicted_spread": -1.1,
+            "win_prob_home": 0.492,
+            "win_prob_away": 0.508,
+            "predicted_spread": -0.2,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Tyler Shough (QB)",
+                "Chris Olave (WR)",
+                "Devaughn Vele (WR)"
+              ],
+              "away": [
+                "Jordan Love (QB)",
+                "Romeo Doubs (WR)",
+                "Christian Watson (WR)"
+              ]
             }
           },
           {
@@ -8274,12 +9164,20 @@
             "home_team": "NYG",
             "away_team": "SF",
             "predicted_winner": "SF",
-            "win_prob_home": 0.424,
-            "win_prob_away": 0.576,
-            "predicted_spread": -2.4,
+            "win_prob_home": 0.395,
+            "win_prob_away": 0.605,
+            "predicted_spread": -3.4,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Wan'Dale Robinson (WR)",
+                "Jameis Winston (QB)",
+                "Darius Slayton (WR)"
+              ],
+              "away": [
+                "Brock Purdy (QB)",
+                "Jauan Jennings (WR)",
+                "Ricky Pearsall (WR)"
+              ]
             }
           },
           {
@@ -8287,12 +9185,20 @@
             "home_team": "TB",
             "away_team": "LAC",
             "predicted_winner": "TB",
-            "win_prob_home": 0.753,
-            "win_prob_away": 0.247,
-            "predicted_spread": 8.8,
+            "win_prob_home": 0.734,
+            "win_prob_away": 0.266,
+            "predicted_spread": 8.0,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Emeka Egbuka (WR)",
+                "Mike Evans (WR)",
+                "Baker Mayfield (QB)"
+              ],
+              "away": [
+                "Justin Herbert (QB)",
+                "Ladd McConkey (WR)",
+                "Keenan Allen (WR)"
+              ]
             }
           },
           {
@@ -8300,25 +9206,41 @@
             "home_team": "TEN",
             "away_team": "WAS",
             "predicted_winner": "WAS",
-            "win_prob_home": 0.462,
-            "win_prob_away": 0.538,
-            "predicted_spread": -1.2,
+            "win_prob_home": 0.398,
+            "win_prob_away": 0.602,
+            "predicted_spread": -3.3,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Cam Ward (QB)",
+                "Chimere Dike (WR)",
+                "Van Jefferson (WR)"
+              ],
+              "away": [
+                "Jayden Daniels (QB)",
+                "Deebo Samuel Sr. (WR)",
+                "Terry McLaurin (WR)"
+              ]
             }
           },
           {
             "week": 13,
             "home_team": "ARI",
             "away_team": "PHI",
-            "predicted_winner": "ARI",
-            "win_prob_home": 0.527,
-            "win_prob_away": 0.473,
-            "predicted_spread": 0.9,
+            "predicted_winner": "PHI",
+            "win_prob_home": 0.448,
+            "win_prob_away": 0.552,
+            "predicted_spread": -1.6,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Michael Wilson (WR)",
+                "Marvin Harrison Jr. (WR)",
+                "Greg Dortch (WR)"
+              ],
+              "away": [
+                "DeVonta Smith (WR)",
+                "A.J. Brown (WR)",
+                "Jalen Hurts (QB)"
+              ]
             }
           },
           {
@@ -8326,12 +9248,20 @@
             "home_team": "DEN",
             "away_team": "MIA",
             "predicted_winner": "DEN",
-            "win_prob_home": 0.717,
-            "win_prob_away": 0.283,
-            "predicted_spread": 7.4,
+            "win_prob_home": 0.71,
+            "win_prob_away": 0.29,
+            "predicted_spread": 7.1,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Courtland Sutton (WR)",
+                "Bo Nix (QB)",
+                "Troy Franklin (WR)"
+              ],
+              "away": [
+                "Jaylen Waddle (WR)",
+                "Tyreek Hill (WR)",
+                "Malik Washington (WR)"
+              ]
             }
           },
           {
@@ -8339,12 +9269,20 @@
             "home_team": "MIN",
             "away_team": "CAR",
             "predicted_winner": "MIN",
-            "win_prob_home": 0.702,
-            "win_prob_away": 0.298,
-            "predicted_spread": 6.8,
+            "win_prob_home": 0.62,
+            "win_prob_away": 0.38,
+            "predicted_spread": 3.9,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Kirk Cousins (QB)",
+                "Justin Jefferson (WR)",
+                "Jordan Addison (WR)"
+              ],
+              "away": [
+                "Bryce Young (QB)",
+                "Tetairoa McMillan (WR)",
+                "Jalen Coker (WR)"
+              ]
             }
           },
           {
@@ -8352,12 +9290,20 @@
             "home_team": "NE",
             "away_team": "BUF",
             "predicted_winner": "BUF",
-            "win_prob_home": 0.356,
-            "win_prob_away": 0.644,
-            "predicted_spread": -4.7,
+            "win_prob_home": 0.386,
+            "win_prob_away": 0.614,
+            "predicted_spread": -3.7,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Drake Maye (QB)",
+                "Stefon Diggs (WR)",
+                "Mack Hollins (WR)"
+              ],
+              "away": [
+                "Josh Allen (QB)",
+                "Khalil Shakir (WR)",
+                "Keon Coleman (WR)"
+              ]
             }
           },
           {
@@ -8365,12 +9311,20 @@
             "home_team": "PIT",
             "away_team": "HOU",
             "predicted_winner": "PIT",
-            "win_prob_home": 0.559,
-            "win_prob_away": 0.441,
-            "predicted_spread": 1.9,
+            "win_prob_home": 0.576,
+            "win_prob_away": 0.424,
+            "predicted_spread": 2.5,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Aaron Rodgers (QB)",
+                "DK Metcalf (WR)",
+                "Calvin Austin III (WR)"
+              ],
+              "away": [
+                "C.J. Stroud (QB)",
+                "Nico Collins (WR)",
+                "Jayden Higgins (WR)"
+              ]
             }
           },
           {
@@ -8378,16 +9332,115 @@
             "home_team": "SEA",
             "away_team": "DAL",
             "predicted_winner": "SEA",
-            "win_prob_home": 0.664,
-            "win_prob_away": 0.336,
-            "predicted_spread": 5.4,
+            "win_prob_home": 0.643,
+            "win_prob_away": 0.357,
+            "predicted_spread": 4.7,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Jaxon Smith-Njigba (WR)",
+                "Rashid Shaheed (WR)",
+                "Cooper Kupp (WR)"
+              ],
+              "away": [
+                "Dak Prescott (QB)",
+                "George Pickens (WR)",
+                "CeeDee Lamb (WR)"
+              ]
             }
           }
         ],
-        "top_fantasy_plays": []
+        "top_fantasy_plays": [
+          {
+            "player_name": "Jahmyr Gibbs",
+            "position": "RB",
+            "team": "DET",
+            "opponent": "ATL",
+            "projected_ppr": 28.5,
+            "matchup_quality": "neutral",
+            "injury_status": "healthy"
+          },
+          {
+            "player_name": "Joe Burrow",
+            "position": "QB",
+            "team": "CIN",
+            "opponent": "CLE",
+            "projected_ppr": 25.4,
+            "matchup_quality": "neutral",
+            "injury_status": "healthy"
+          },
+          {
+            "player_name": "Josh Allen",
+            "position": "QB",
+            "team": "BUF",
+            "opponent": "NE",
+            "projected_ppr": 23.4,
+            "matchup_quality": "neutral",
+            "injury_status": "healthy"
+          },
+          {
+            "player_name": "Christian McCaffrey",
+            "position": "RB",
+            "team": "SF",
+            "opponent": "NYG",
+            "projected_ppr": 22.7,
+            "matchup_quality": "neutral",
+            "injury_status": "healthy"
+          },
+          {
+            "player_name": "Brock Purdy",
+            "position": "QB",
+            "team": "SF",
+            "opponent": "NYG",
+            "projected_ppr": 22.1,
+            "matchup_quality": "neutral",
+            "injury_status": "healthy"
+          },
+          {
+            "player_name": "Jaxon Smith-Njigba",
+            "position": "WR",
+            "team": "SEA",
+            "opponent": "DAL",
+            "projected_ppr": 22.0,
+            "matchup_quality": "neutral",
+            "injury_status": "healthy"
+          },
+          {
+            "player_name": "Puka Nacua",
+            "position": "WR",
+            "team": "LA",
+            "opponent": "KC",
+            "projected_ppr": 21.8,
+            "matchup_quality": "neutral",
+            "injury_status": "healthy"
+          },
+          {
+            "player_name": "Dak Prescott",
+            "position": "QB",
+            "team": "DAL",
+            "opponent": "SEA",
+            "projected_ppr": 21.2,
+            "matchup_quality": "neutral",
+            "injury_status": "healthy"
+          },
+          {
+            "player_name": "C.J. Stroud",
+            "position": "QB",
+            "team": "HOU",
+            "opponent": "PIT",
+            "projected_ppr": 20.7,
+            "matchup_quality": "neutral",
+            "injury_status": "healthy"
+          },
+          {
+            "player_name": "Chuba Hubbard",
+            "position": "RB",
+            "team": "CAR",
+            "opponent": "MIN",
+            "projected_ppr": 20.5,
+            "matchup_quality": "neutral",
+            "injury_status": "healthy"
+          }
+        ]
       },
       "season_context": {
         "week": 12,
@@ -8395,49 +9448,49 @@
           {
             "division": "AFC East",
             "leader": "BUF",
-            "wins": 8,
+            "wins": 10,
             "losses": 1
           },
           {
             "division": "AFC North",
             "leader": "CIN",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "AFC South",
             "leader": "JAX",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "AFC West",
             "leader": "DEN",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "NFC East",
             "leader": "NYG",
-            "wins": 5,
+            "wins": 7,
             "losses": 3
           },
           {
             "division": "NFC North",
-            "leader": "DET",
-            "wins": 7,
+            "leader": "CHI",
+            "wins": 9,
             "losses": 2
           },
           {
             "division": "NFC South",
             "leader": "CAR",
-            "wins": 4,
+            "wins": 6,
             "losses": 5
           },
           {
             "division": "NFC West",
             "leader": "SF",
-            "wins": 8,
+            "wins": 10,
             "losses": 1
           }
         ],
@@ -8461,10 +9514,10 @@
             "week": 14,
             "home_team": "NE",
             "away_team": "MIN",
-            "predicted_winner": "MIN",
-            "win_prob_home": 0.418,
-            "win_prob_away": 0.582,
-            "predicted_spread": -2.6,
+            "predicted_winner": "NE",
+            "win_prob_home": 0.501,
+            "win_prob_away": 0.499,
+            "predicted_spread": 0.1,
             "key_players": {
               "home": [],
               "away": []
@@ -8475,9 +9528,9 @@
             "home_team": "BAL",
             "away_team": "TB",
             "predicted_winner": "TB",
-            "win_prob_home": 0.365,
-            "win_prob_away": 0.635,
-            "predicted_spread": -4.4,
+            "win_prob_home": 0.465,
+            "win_prob_away": 0.535,
+            "predicted_spread": -1.1,
             "key_players": {
               "home": [],
               "away": []
@@ -8488,9 +9541,9 @@
             "home_team": "CAR",
             "away_team": "NO",
             "predicted_winner": "CAR",
-            "win_prob_home": 0.57,
-            "win_prob_away": 0.43,
-            "predicted_spread": 2.3,
+            "win_prob_home": 0.623,
+            "win_prob_away": 0.377,
+            "predicted_spread": 4.0,
             "key_players": {
               "home": [],
               "away": []
@@ -8501,9 +9554,9 @@
             "home_team": "CLE",
             "away_team": "ATL",
             "predicted_winner": "CLE",
-            "win_prob_home": 0.596,
-            "win_prob_away": 0.404,
-            "predicted_spread": 3.1,
+            "win_prob_home": 0.607,
+            "win_prob_away": 0.393,
+            "predicted_spread": 3.5,
             "key_players": {
               "home": [],
               "away": []
@@ -8514,9 +9567,9 @@
             "home_team": "DET",
             "away_team": "TEN",
             "predicted_winner": "DET",
-            "win_prob_home": 0.771,
-            "win_prob_away": 0.229,
-            "predicted_spread": 9.5,
+            "win_prob_home": 0.8,
+            "win_prob_away": 0.2,
+            "predicted_spread": 10.8,
             "key_players": {
               "home": [],
               "away": []
@@ -8527,9 +9580,9 @@
             "home_team": "MIA",
             "away_team": "CHI",
             "predicted_winner": "CHI",
-            "win_prob_home": 0.33,
-            "win_prob_away": 0.67,
-            "predicted_spread": -5.6,
+            "win_prob_home": 0.286,
+            "win_prob_away": 0.714,
+            "predicted_spread": -7.2,
             "key_players": {
               "home": [],
               "away": []
@@ -8540,9 +9593,9 @@
             "home_team": "NYJ",
             "away_team": "DEN",
             "predicted_winner": "DEN",
-            "win_prob_home": 0.352,
-            "win_prob_away": 0.648,
-            "predicted_spread": -4.8,
+            "win_prob_home": 0.435,
+            "win_prob_away": 0.565,
+            "predicted_spread": -2.1,
             "key_players": {
               "home": [],
               "away": []
@@ -8553,9 +9606,9 @@
             "home_team": "PHI",
             "away_team": "IND",
             "predicted_winner": "PHI",
-            "win_prob_home": 0.537,
-            "win_prob_away": 0.463,
-            "predicted_spread": 1.2,
+            "win_prob_home": 0.608,
+            "win_prob_away": 0.392,
+            "predicted_spread": 3.5,
             "key_players": {
               "home": [],
               "away": []
@@ -8566,9 +9619,9 @@
             "home_team": "WAS",
             "away_team": "HOU",
             "predicted_winner": "WAS",
-            "win_prob_home": 0.504,
-            "win_prob_away": 0.496,
-            "predicted_spread": 0.1,
+            "win_prob_home": 0.51,
+            "win_prob_away": 0.49,
+            "predicted_spread": 0.4,
             "key_players": {
               "home": [],
               "away": []
@@ -8579,9 +9632,9 @@
             "home_team": "LV",
             "away_team": "LAC",
             "predicted_winner": "LV",
-            "win_prob_home": 0.614,
-            "win_prob_away": 0.386,
-            "predicted_spread": 3.7,
+            "win_prob_home": 0.667,
+            "win_prob_away": 0.333,
+            "predicted_spread": 5.5,
             "key_players": {
               "home": [],
               "away": []
@@ -8592,9 +9645,9 @@
             "home_team": "CIN",
             "away_team": "KC",
             "predicted_winner": "CIN",
-            "win_prob_home": 0.598,
-            "win_prob_away": 0.402,
-            "predicted_spread": 3.2,
+            "win_prob_home": 0.542,
+            "win_prob_away": 0.458,
+            "predicted_spread": 1.4,
             "key_players": {
               "home": [],
               "away": []
@@ -8605,9 +9658,9 @@
             "home_team": "SEA",
             "away_team": "NYG",
             "predicted_winner": "SEA",
-            "win_prob_home": 0.665,
-            "win_prob_away": 0.335,
-            "predicted_spread": 5.5,
+            "win_prob_home": 0.638,
+            "win_prob_away": 0.362,
+            "predicted_spread": 4.5,
             "key_players": {
               "home": [],
               "away": []
@@ -8618,9 +9671,9 @@
             "home_team": "SF",
             "away_team": "LA",
             "predicted_winner": "SF",
-            "win_prob_home": 0.548,
-            "win_prob_away": 0.452,
-            "predicted_spread": 1.6,
+            "win_prob_home": 0.584,
+            "win_prob_away": 0.416,
+            "predicted_spread": 2.7,
             "key_players": {
               "home": [],
               "away": []
@@ -8631,9 +9684,9 @@
             "home_team": "GB",
             "away_team": "BUF",
             "predicted_winner": "BUF",
-            "win_prob_home": 0.415,
-            "win_prob_away": 0.585,
-            "predicted_spread": -2.7,
+            "win_prob_home": 0.376,
+            "win_prob_away": 0.624,
+            "predicted_spread": -4.0,
             "key_players": {
               "home": [],
               "away": []
@@ -8644,9 +9697,9 @@
             "home_team": "JAX",
             "away_team": "PIT",
             "predicted_winner": "JAX",
-            "win_prob_home": 0.732,
-            "win_prob_away": 0.269,
-            "predicted_spread": 7.9,
+            "win_prob_home": 0.659,
+            "win_prob_away": 0.341,
+            "predicted_spread": 5.3,
             "key_players": {
               "home": [],
               "away": []
@@ -8661,49 +9714,49 @@
           {
             "division": "AFC East",
             "leader": "BUF",
-            "wins": 8,
+            "wins": 10,
             "losses": 1
           },
           {
             "division": "AFC North",
             "leader": "CIN",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "AFC South",
             "leader": "JAX",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "AFC West",
             "leader": "DEN",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "NFC East",
             "leader": "NYG",
-            "wins": 5,
+            "wins": 7,
             "losses": 3
           },
           {
             "division": "NFC North",
-            "leader": "DET",
-            "wins": 7,
+            "leader": "CHI",
+            "wins": 9,
             "losses": 2
           },
           {
             "division": "NFC South",
             "leader": "CAR",
-            "wins": 4,
+            "wins": 6,
             "losses": 5
           },
           {
             "division": "NFC West",
             "leader": "SF",
-            "wins": 8,
+            "wins": 10,
             "losses": 1
           }
         ],
@@ -8728,9 +9781,9 @@
             "home_team": "LAC",
             "away_team": "SF",
             "predicted_winner": "SF",
-            "win_prob_home": 0.31,
-            "win_prob_away": 0.69,
-            "predicted_spread": -6.3,
+            "win_prob_home": 0.219,
+            "win_prob_away": 0.781,
+            "predicted_spread": -9.8,
             "key_players": {
               "home": [],
               "away": []
@@ -8741,9 +9794,9 @@
             "home_team": "PHI",
             "away_team": "SEA",
             "predicted_winner": "SEA",
-            "win_prob_home": 0.34,
-            "win_prob_away": 0.66,
-            "predicted_spread": -5.2,
+            "win_prob_home": 0.379,
+            "win_prob_away": 0.621,
+            "predicted_spread": -3.9,
             "key_players": {
               "home": [],
               "away": []
@@ -8754,9 +9807,9 @@
             "home_team": "BUF",
             "away_team": "CHI",
             "predicted_winner": "BUF",
-            "win_prob_home": 0.6,
-            "win_prob_away": 0.4,
-            "predicted_spread": 3.3,
+            "win_prob_home": 0.607,
+            "win_prob_away": 0.393,
+            "predicted_spread": 3.5,
             "key_players": {
               "home": [],
               "away": []
@@ -8767,9 +9820,9 @@
             "home_team": "CAR",
             "away_team": "CIN",
             "predicted_winner": "CIN",
-            "win_prob_home": 0.34,
-            "win_prob_away": 0.66,
-            "predicted_spread": -5.2,
+            "win_prob_home": 0.419,
+            "win_prob_away": 0.581,
+            "predicted_spread": -2.6,
             "key_players": {
               "home": [],
               "away": []
@@ -8780,9 +9833,9 @@
             "home_team": "GB",
             "away_team": "MIA",
             "predicted_winner": "GB",
-            "win_prob_home": 0.684,
-            "win_prob_away": 0.316,
-            "predicted_spread": 6.1,
+            "win_prob_home": 0.698,
+            "win_prob_away": 0.302,
+            "predicted_spread": 6.7,
             "key_players": {
               "home": [],
               "away": []
@@ -8793,9 +9846,9 @@
             "home_team": "HOU",
             "away_team": "JAX",
             "predicted_winner": "JAX",
-            "win_prob_home": 0.367,
-            "win_prob_away": 0.633,
-            "predicted_spread": -4.3,
+            "win_prob_home": 0.432,
+            "win_prob_away": 0.568,
+            "predicted_spread": -2.2,
             "key_players": {
               "home": [],
               "away": []
@@ -8806,9 +9859,9 @@
             "home_team": "NYG",
             "away_team": "CLE",
             "predicted_winner": "NYG",
-            "win_prob_home": 0.588,
-            "win_prob_away": 0.412,
-            "predicted_spread": 2.9,
+            "win_prob_home": 0.633,
+            "win_prob_away": 0.367,
+            "predicted_spread": 4.3,
             "key_players": {
               "home": [],
               "away": []
@@ -8819,9 +9872,9 @@
             "home_team": "PIT",
             "away_team": "BAL",
             "predicted_winner": "PIT",
-            "win_prob_home": 0.702,
-            "win_prob_away": 0.298,
-            "predicted_spread": 6.8,
+            "win_prob_home": 0.717,
+            "win_prob_away": 0.283,
+            "predicted_spread": 7.3,
             "key_players": {
               "home": [],
               "away": []
@@ -8832,9 +9885,9 @@
             "home_team": "TB",
             "away_team": "NO",
             "predicted_winner": "TB",
-            "win_prob_home": 0.689,
-            "win_prob_away": 0.311,
-            "predicted_spread": 6.3,
+            "win_prob_home": 0.613,
+            "win_prob_away": 0.387,
+            "predicted_spread": 3.7,
             "key_players": {
               "home": [],
               "away": []
@@ -8845,9 +9898,9 @@
             "home_team": "TEN",
             "away_team": "IND",
             "predicted_winner": "TEN",
-            "win_prob_home": 0.554,
-            "win_prob_away": 0.446,
-            "predicted_spread": 1.8,
+            "win_prob_home": 0.546,
+            "win_prob_away": 0.454,
+            "predicted_spread": 1.5,
             "key_players": {
               "home": [],
               "away": []
@@ -8858,9 +9911,9 @@
             "home_team": "WAS",
             "away_team": "ATL",
             "predicted_winner": "WAS",
-            "win_prob_home": 0.629,
-            "win_prob_away": 0.371,
-            "predicted_spread": 4.2,
+            "win_prob_home": 0.679,
+            "win_prob_away": 0.321,
+            "predicted_spread": 6.0,
             "key_players": {
               "home": [],
               "away": []
@@ -8870,10 +9923,10 @@
             "week": 15,
             "home_team": "ARI",
             "away_team": "NYJ",
-            "predicted_winner": "ARI",
-            "win_prob_home": 0.54,
-            "win_prob_away": 0.46,
-            "predicted_spread": 1.3,
+            "predicted_winner": "NYJ",
+            "win_prob_home": 0.467,
+            "win_prob_away": 0.533,
+            "predicted_spread": -1.1,
             "key_players": {
               "home": [],
               "away": []
@@ -8884,9 +9937,9 @@
             "home_team": "LA",
             "away_team": "DAL",
             "predicted_winner": "LA",
-            "win_prob_home": 0.691,
-            "win_prob_away": 0.309,
-            "predicted_spread": 6.4,
+            "win_prob_home": 0.69,
+            "win_prob_away": 0.31,
+            "predicted_spread": 6.3,
             "key_players": {
               "home": [],
               "away": []
@@ -8897,9 +9950,9 @@
             "home_team": "LV",
             "away_team": "DEN",
             "predicted_winner": "DEN",
-            "win_prob_home": 0.406,
-            "win_prob_away": 0.594,
-            "predicted_spread": -3.0,
+            "win_prob_home": 0.456,
+            "win_prob_away": 0.544,
+            "predicted_spread": -1.4,
             "key_players": {
               "home": [],
               "away": []
@@ -8909,10 +9962,10 @@
             "week": 15,
             "home_team": "MIN",
             "away_team": "DET",
-            "predicted_winner": "MIN",
-            "win_prob_home": 0.53,
-            "win_prob_away": 0.47,
-            "predicted_spread": 1.0,
+            "predicted_winner": "DET",
+            "win_prob_home": 0.489,
+            "win_prob_away": 0.511,
+            "predicted_spread": -0.3,
             "key_players": {
               "home": [],
               "away": []
@@ -8923,9 +9976,9 @@
             "home_team": "KC",
             "away_team": "NE",
             "predicted_winner": "KC",
-            "win_prob_home": 0.71,
-            "win_prob_away": 0.29,
-            "predicted_spread": 7.1,
+            "win_prob_home": 0.693,
+            "win_prob_away": 0.307,
+            "predicted_spread": 6.5,
             "key_players": {
               "home": [],
               "away": []
@@ -8940,49 +9993,49 @@
           {
             "division": "AFC East",
             "leader": "BUF",
-            "wins": 8,
+            "wins": 10,
             "losses": 1
           },
           {
             "division": "AFC North",
             "leader": "CIN",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "AFC South",
             "leader": "JAX",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "AFC West",
             "leader": "DEN",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "NFC East",
             "leader": "NYG",
-            "wins": 5,
+            "wins": 7,
             "losses": 3
           },
           {
             "division": "NFC North",
-            "leader": "DET",
-            "wins": 7,
+            "leader": "CHI",
+            "wins": 9,
             "losses": 2
           },
           {
             "division": "NFC South",
             "leader": "CAR",
-            "wins": 4,
+            "wins": 6,
             "losses": 5
           },
           {
             "division": "NFC West",
             "leader": "SF",
-            "wins": 8,
+            "wins": 10,
             "losses": 1
           }
         ],
@@ -9007,9 +10060,9 @@
             "home_team": "PHI",
             "away_team": "HOU",
             "predicted_winner": "HOU",
-            "win_prob_home": 0.393,
-            "win_prob_away": 0.607,
-            "predicted_spread": -3.5,
+            "win_prob_home": 0.414,
+            "win_prob_away": 0.586,
+            "predicted_spread": -2.8,
             "key_players": {
               "home": [],
               "away": []
@@ -9020,9 +10073,9 @@
             "home_team": "CHI",
             "away_team": "GB",
             "predicted_winner": "CHI",
-            "win_prob_home": 0.652,
-            "win_prob_away": 0.348,
-            "predicted_spread": 5.0,
+            "win_prob_home": 0.682,
+            "win_prob_away": 0.318,
+            "predicted_spread": 6.1,
             "key_players": {
               "home": [],
               "away": []
@@ -9033,9 +10086,9 @@
             "home_team": "DEN",
             "away_team": "BUF",
             "predicted_winner": "BUF",
-            "win_prob_home": 0.455,
-            "win_prob_away": 0.545,
-            "predicted_spread": -1.4,
+            "win_prob_home": 0.389,
+            "win_prob_away": 0.611,
+            "predicted_spread": -3.6,
             "key_players": {
               "home": [],
               "away": []
@@ -9046,9 +10099,9 @@
             "home_team": "SEA",
             "away_team": "LA",
             "predicted_winner": "SEA",
-            "win_prob_home": 0.528,
-            "win_prob_away": 0.472,
-            "predicted_spread": 0.9,
+            "win_prob_home": 0.505,
+            "win_prob_away": 0.495,
+            "predicted_spread": 0.2,
             "key_players": {
               "home": [],
               "away": []
@@ -9059,9 +10112,9 @@
             "home_team": "ATL",
             "away_team": "TB",
             "predicted_winner": "TB",
-            "win_prob_home": 0.391,
-            "win_prob_away": 0.61,
-            "predicted_spread": -3.5,
+            "win_prob_home": 0.444,
+            "win_prob_away": 0.556,
+            "predicted_spread": -1.8,
             "key_players": {
               "home": [],
               "away": []
@@ -9071,10 +10124,10 @@
             "week": 16,
             "home_team": "BAL",
             "away_team": "CLE",
-            "predicted_winner": "CLE",
-            "win_prob_home": 0.491,
-            "win_prob_away": 0.509,
-            "predicted_spread": -0.3,
+            "predicted_winner": "BAL",
+            "win_prob_home": 0.528,
+            "win_prob_away": 0.472,
+            "predicted_spread": 0.9,
             "key_players": {
               "home": [],
               "away": []
@@ -9085,9 +10138,9 @@
             "home_team": "IND",
             "away_team": "CIN",
             "predicted_winner": "CIN",
-            "win_prob_home": 0.29,
-            "win_prob_away": 0.71,
-            "predicted_spread": -7.0,
+            "win_prob_home": 0.288,
+            "win_prob_away": 0.712,
+            "predicted_spread": -7.1,
             "key_players": {
               "home": [],
               "away": []
@@ -9098,9 +10151,9 @@
             "home_team": "MIA",
             "away_team": "LAC",
             "predicted_winner": "MIA",
-            "win_prob_home": 0.593,
-            "win_prob_away": 0.407,
-            "predicted_spread": 3.0,
+            "win_prob_home": 0.608,
+            "win_prob_away": 0.392,
+            "predicted_spread": 3.5,
             "key_players": {
               "home": [],
               "away": []
@@ -9111,9 +10164,9 @@
             "home_team": "MIN",
             "away_team": "WAS",
             "predicted_winner": "MIN",
-            "win_prob_home": 0.673,
-            "win_prob_away": 0.327,
-            "predicted_spread": 5.7,
+            "win_prob_home": 0.615,
+            "win_prob_away": 0.385,
+            "predicted_spread": 3.8,
             "key_players": {
               "home": [],
               "away": []
@@ -9124,9 +10177,9 @@
             "home_team": "NO",
             "away_team": "ARI",
             "predicted_winner": "NO",
-            "win_prob_home": 0.649,
-            "win_prob_away": 0.351,
-            "predicted_spread": 4.9,
+            "win_prob_home": 0.683,
+            "win_prob_away": 0.317,
+            "predicted_spread": 6.1,
             "key_players": {
               "home": [],
               "away": []
@@ -9137,9 +10190,9 @@
             "home_team": "NYJ",
             "away_team": "NE",
             "predicted_winner": "NE",
-            "win_prob_home": 0.45,
-            "win_prob_away": 0.55,
-            "predicted_spread": -1.6,
+            "win_prob_home": 0.439,
+            "win_prob_away": 0.561,
+            "predicted_spread": -1.9,
             "key_players": {
               "home": [],
               "away": []
@@ -9150,9 +10203,9 @@
             "home_team": "PIT",
             "away_team": "CAR",
             "predicted_winner": "PIT",
-            "win_prob_home": 0.643,
-            "win_prob_away": 0.357,
-            "predicted_spread": 4.7,
+            "win_prob_home": 0.626,
+            "win_prob_away": 0.374,
+            "predicted_spread": 4.1,
             "key_players": {
               "home": [],
               "away": []
@@ -9163,9 +10216,9 @@
             "home_team": "LV",
             "away_team": "TEN",
             "predicted_winner": "LV",
-            "win_prob_home": 0.585,
-            "win_prob_away": 0.415,
-            "predicted_spread": 2.8,
+            "win_prob_home": 0.621,
+            "win_prob_away": 0.379,
+            "predicted_spread": 4.0,
             "key_players": {
               "home": [],
               "away": []
@@ -9176,9 +10229,9 @@
             "home_team": "KC",
             "away_team": "SF",
             "predicted_winner": "KC",
-            "win_prob_home": 0.574,
-            "win_prob_away": 0.426,
-            "predicted_spread": 2.4,
+            "win_prob_home": 0.544,
+            "win_prob_away": 0.456,
+            "predicted_spread": 1.4,
             "key_players": {
               "home": [],
               "away": []
@@ -9189,9 +10242,9 @@
             "home_team": "DAL",
             "away_team": "JAX",
             "predicted_winner": "JAX",
-            "win_prob_home": 0.316,
-            "win_prob_away": 0.684,
-            "predicted_spread": -6.1,
+            "win_prob_home": 0.381,
+            "win_prob_away": 0.619,
+            "predicted_spread": -3.9,
             "key_players": {
               "home": [],
               "away": []
@@ -9202,9 +10255,9 @@
             "home_team": "DET",
             "away_team": "NYG",
             "predicted_winner": "DET",
-            "win_prob_home": 0.699,
-            "win_prob_away": 0.301,
-            "predicted_spread": 6.7,
+            "win_prob_home": 0.678,
+            "win_prob_away": 0.322,
+            "predicted_spread": 5.9,
             "key_players": {
               "home": [],
               "away": []
@@ -9219,49 +10272,49 @@
           {
             "division": "AFC East",
             "leader": "BUF",
-            "wins": 8,
+            "wins": 10,
             "losses": 1
           },
           {
             "division": "AFC North",
             "leader": "CIN",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "AFC South",
             "leader": "JAX",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "AFC West",
             "leader": "DEN",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "NFC East",
             "leader": "NYG",
-            "wins": 5,
+            "wins": 7,
             "losses": 3
           },
           {
             "division": "NFC North",
-            "leader": "DET",
-            "wins": 7,
+            "leader": "CHI",
+            "wins": 9,
             "losses": 2
           },
           {
             "division": "NFC South",
             "leader": "CAR",
-            "wins": 4,
+            "wins": 6,
             "losses": 5
           },
           {
             "division": "NFC West",
             "leader": "SF",
-            "wins": 8,
+            "wins": 10,
             "losses": 1
           }
         ],
@@ -9286,9 +10339,9 @@
             "home_team": "CIN",
             "away_team": "BAL",
             "predicted_winner": "CIN",
-            "win_prob_home": 0.801,
-            "win_prob_away": 0.199,
-            "predicted_spread": 10.8,
+            "win_prob_home": 0.768,
+            "win_prob_away": 0.232,
+            "predicted_spread": 9.4,
             "key_players": {
               "home": [],
               "away": []
@@ -9299,9 +10352,9 @@
             "home_team": "ATL",
             "away_team": "NO",
             "predicted_winner": "ATL",
-            "win_prob_home": 0.53,
-            "win_prob_away": 0.47,
-            "predicted_spread": 1.0,
+            "win_prob_home": 0.501,
+            "win_prob_away": 0.499,
+            "predicted_spread": 0.1,
             "key_players": {
               "home": [],
               "away": []
@@ -9312,9 +10365,9 @@
             "home_team": "CAR",
             "away_team": "SEA",
             "predicted_winner": "SEA",
-            "win_prob_home": 0.413,
-            "win_prob_away": 0.587,
-            "predicted_spread": -2.8,
+            "win_prob_home": 0.469,
+            "win_prob_away": 0.531,
+            "predicted_spread": -1.0,
             "key_players": {
               "home": [],
               "away": []
@@ -9325,9 +10378,9 @@
             "home_team": "CLE",
             "away_team": "IND",
             "predicted_winner": "CLE",
-            "win_prob_home": 0.613,
-            "win_prob_away": 0.387,
-            "predicted_spread": 3.7,
+            "win_prob_home": 0.626,
+            "win_prob_away": 0.374,
+            "predicted_spread": 4.1,
             "key_players": {
               "home": [],
               "away": []
@@ -9338,9 +10391,9 @@
             "home_team": "DAL",
             "away_team": "NYG",
             "predicted_winner": "DAL",
-            "win_prob_home": 0.558,
-            "win_prob_away": 0.442,
-            "predicted_spread": 1.9,
+            "win_prob_home": 0.552,
+            "win_prob_away": 0.448,
+            "predicted_spread": 1.7,
             "key_players": {
               "home": [],
               "away": []
@@ -9351,9 +10404,9 @@
             "home_team": "JAX",
             "away_team": "WAS",
             "predicted_winner": "JAX",
-            "win_prob_home": 0.773,
-            "win_prob_away": 0.227,
-            "predicted_spread": 9.6,
+            "win_prob_home": 0.716,
+            "win_prob_away": 0.284,
+            "predicted_spread": 7.3,
             "key_players": {
               "home": [],
               "away": []
@@ -9364,9 +10417,9 @@
             "home_team": "LAC",
             "away_team": "KC",
             "predicted_winner": "KC",
-            "win_prob_home": 0.296,
-            "win_prob_away": 0.704,
-            "predicted_spread": -6.8,
+            "win_prob_home": 0.229,
+            "win_prob_away": 0.771,
+            "predicted_spread": -9.4,
             "key_players": {
               "home": [],
               "away": []
@@ -9377,9 +10430,9 @@
             "home_team": "MIA",
             "away_team": "BUF",
             "predicted_winner": "BUF",
-            "win_prob_home": 0.293,
-            "win_prob_away": 0.707,
-            "predicted_spread": -6.9,
+            "win_prob_home": 0.247,
+            "win_prob_away": 0.753,
+            "predicted_spread": -8.7,
             "key_players": {
               "home": [],
               "away": []
@@ -9389,10 +10442,10 @@
             "week": 17,
             "home_team": "NE",
             "away_team": "DEN",
-            "predicted_winner": "DEN",
-            "win_prob_home": 0.455,
-            "win_prob_away": 0.545,
-            "predicted_spread": -1.4,
+            "predicted_winner": "NE",
+            "win_prob_home": 0.554,
+            "win_prob_away": 0.446,
+            "predicted_spread": 1.8,
             "key_players": {
               "home": [],
               "away": []
@@ -9403,9 +10456,9 @@
             "home_team": "NYJ",
             "away_team": "MIN",
             "predicted_winner": "MIN",
-            "win_prob_home": 0.318,
-            "win_prob_away": 0.682,
-            "predicted_spread": -6.0,
+            "win_prob_home": 0.384,
+            "win_prob_away": 0.616,
+            "predicted_spread": -3.7,
             "key_players": {
               "home": [],
               "away": []
@@ -9415,20 +10468,7 @@
             "week": 17,
             "home_team": "TB",
             "away_team": "LA",
-            "predicted_winner": "TB",
-            "win_prob_home": 0.512,
-            "win_prob_away": 0.488,
-            "predicted_spread": 0.4,
-            "key_players": {
-              "home": [],
-              "away": []
-            }
-          },
-          {
-            "week": 17,
-            "home_team": "TEN",
-            "away_team": "PIT",
-            "predicted_winner": "PIT",
+            "predicted_winner": "LA",
             "win_prob_home": 0.407,
             "win_prob_away": 0.593,
             "predicted_spread": -3.0,
@@ -9439,12 +10479,25 @@
           },
           {
             "week": 17,
+            "home_team": "TEN",
+            "away_team": "PIT",
+            "predicted_winner": "PIT",
+            "win_prob_home": 0.337,
+            "win_prob_away": 0.663,
+            "predicted_spread": -5.3,
+            "key_players": {
+              "home": [],
+              "away": []
+            }
+          },
+          {
+            "week": 17,
             "home_team": "ARI",
             "away_team": "LV",
             "predicted_winner": "LV",
-            "win_prob_home": 0.482,
-            "win_prob_away": 0.518,
-            "predicted_spread": -0.5,
+            "win_prob_home": 0.446,
+            "win_prob_away": 0.554,
+            "predicted_spread": -1.7,
             "key_players": {
               "home": [],
               "away": []
@@ -9455,9 +10508,9 @@
             "home_team": "CHI",
             "away_team": "DET",
             "predicted_winner": "CHI",
-            "win_prob_home": 0.551,
-            "win_prob_away": 0.449,
-            "predicted_spread": 1.7,
+            "win_prob_home": 0.555,
+            "win_prob_away": 0.445,
+            "predicted_spread": 1.8,
             "key_players": {
               "home": [],
               "away": []
@@ -9468,9 +10521,9 @@
             "home_team": "SF",
             "away_team": "PHI",
             "predicted_winner": "SF",
-            "win_prob_home": 0.77,
-            "win_prob_away": 0.23,
-            "predicted_spread": 9.4,
+            "win_prob_home": 0.782,
+            "win_prob_away": 0.218,
+            "predicted_spread": 9.9,
             "key_players": {
               "home": [],
               "away": []
@@ -9481,9 +10534,9 @@
             "home_team": "GB",
             "away_team": "HOU",
             "predicted_winner": "GB",
-            "win_prob_home": 0.548,
-            "win_prob_away": 0.452,
-            "predicted_spread": 1.6,
+            "win_prob_home": 0.503,
+            "win_prob_away": 0.497,
+            "predicted_spread": 0.1,
             "key_players": {
               "home": [],
               "away": []
@@ -9498,49 +10551,49 @@
           {
             "division": "AFC East",
             "leader": "BUF",
-            "wins": 8,
+            "wins": 10,
             "losses": 1
           },
           {
             "division": "AFC North",
             "leader": "CIN",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "AFC South",
             "leader": "JAX",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "AFC West",
             "leader": "DEN",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "NFC East",
             "leader": "NYG",
-            "wins": 5,
+            "wins": 7,
             "losses": 3
           },
           {
             "division": "NFC North",
-            "leader": "DET",
-            "wins": 7,
+            "leader": "CHI",
+            "wins": 9,
             "losses": 2
           },
           {
             "division": "NFC South",
             "leader": "CAR",
-            "wins": 4,
+            "wins": 6,
             "losses": 5
           },
           {
             "division": "NFC West",
             "leader": "SF",
-            "wins": 8,
+            "wins": 10,
             "losses": 1
           }
         ],
@@ -9565,9 +10618,9 @@
             "home_team": "ARI",
             "away_team": "SF",
             "predicted_winner": "SF",
-            "win_prob_home": 0.296,
-            "win_prob_away": 0.704,
-            "predicted_spread": -6.8,
+            "win_prob_home": 0.222,
+            "win_prob_away": 0.778,
+            "predicted_spread": -9.7,
             "key_players": {
               "home": [],
               "away": []
@@ -9578,9 +10631,9 @@
             "home_team": "BAL",
             "away_team": "PIT",
             "predicted_winner": "PIT",
-            "win_prob_home": 0.402,
-            "win_prob_away": 0.598,
-            "predicted_spread": -3.1,
+            "win_prob_home": 0.385,
+            "win_prob_away": 0.615,
+            "predicted_spread": -3.7,
             "key_players": {
               "home": [],
               "away": []
@@ -9591,9 +10644,9 @@
             "home_team": "BUF",
             "away_team": "NYJ",
             "predicted_winner": "BUF",
-            "win_prob_home": 0.815,
-            "win_prob_away": 0.185,
-            "predicted_spread": 11.5,
+            "win_prob_home": 0.803,
+            "win_prob_away": 0.197,
+            "predicted_spread": 10.9,
             "key_players": {
               "home": [],
               "away": []
@@ -9604,9 +10657,9 @@
             "home_team": "CAR",
             "away_team": "ATL",
             "predicted_winner": "CAR",
-            "win_prob_home": 0.596,
-            "win_prob_away": 0.404,
-            "predicted_spread": 3.1,
+            "win_prob_home": 0.674,
+            "win_prob_away": 0.326,
+            "predicted_spread": 5.8,
             "key_players": {
               "home": [],
               "away": []
@@ -9617,9 +10670,9 @@
             "home_team": "CIN",
             "away_team": "CLE",
             "predicted_winner": "CIN",
-            "win_prob_home": 0.755,
-            "win_prob_away": 0.245,
-            "predicted_spread": 8.8,
+            "win_prob_home": 0.747,
+            "win_prob_away": 0.253,
+            "predicted_spread": 8.5,
             "key_players": {
               "home": [],
               "away": []
@@ -9630,9 +10683,9 @@
             "home_team": "DEN",
             "away_team": "LAC",
             "predicted_winner": "DEN",
-            "win_prob_home": 0.746,
-            "win_prob_away": 0.255,
-            "predicted_spread": 8.4,
+            "win_prob_home": 0.751,
+            "win_prob_away": 0.249,
+            "predicted_spread": 8.7,
             "key_players": {
               "home": [],
               "away": []
@@ -9643,9 +10696,9 @@
             "home_team": "GB",
             "away_team": "DET",
             "predicted_winner": "DET",
-            "win_prob_home": 0.453,
-            "win_prob_away": 0.547,
-            "predicted_spread": -1.5,
+            "win_prob_home": 0.423,
+            "win_prob_away": 0.577,
+            "predicted_spread": -2.5,
             "key_players": {
               "home": [],
               "away": []
@@ -9656,9 +10709,9 @@
             "home_team": "HOU",
             "away_team": "TEN",
             "predicted_winner": "HOU",
-            "win_prob_home": 0.696,
-            "win_prob_away": 0.304,
-            "predicted_spread": 6.6,
+            "win_prob_home": 0.743,
+            "win_prob_away": 0.257,
+            "predicted_spread": 8.4,
             "key_players": {
               "home": [],
               "away": []
@@ -9669,9 +10722,9 @@
             "home_team": "IND",
             "away_team": "JAX",
             "predicted_winner": "JAX",
-            "win_prob_home": 0.244,
-            "win_prob_away": 0.756,
-            "predicted_spread": -8.8,
+            "win_prob_home": 0.257,
+            "win_prob_away": 0.743,
+            "predicted_spread": -8.3,
             "key_players": {
               "home": [],
               "away": []
@@ -9682,9 +10735,9 @@
             "home_team": "KC",
             "away_team": "LV",
             "predicted_winner": "KC",
-            "win_prob_home": 0.749,
-            "win_prob_away": 0.251,
-            "predicted_spread": 8.6,
+            "win_prob_home": 0.77,
+            "win_prob_away": 0.23,
+            "predicted_spread": 9.5,
             "key_players": {
               "home": [],
               "away": []
@@ -9695,9 +10748,9 @@
             "home_team": "LA",
             "away_team": "SEA",
             "predicted_winner": "LA",
-            "win_prob_home": 0.587,
-            "win_prob_away": 0.413,
-            "predicted_spread": 2.8,
+            "win_prob_home": 0.609,
+            "win_prob_away": 0.392,
+            "predicted_spread": 3.5,
             "key_players": {
               "home": [],
               "away": []
@@ -9707,10 +10760,10 @@
             "week": 18,
             "home_team": "MIN",
             "away_team": "CHI",
-            "predicted_winner": "MIN",
-            "win_prob_home": 0.536,
-            "win_prob_away": 0.464,
-            "predicted_spread": 1.2,
+            "predicted_winner": "CHI",
+            "win_prob_home": 0.491,
+            "win_prob_away": 0.509,
+            "predicted_spread": -0.3,
             "key_players": {
               "home": [],
               "away": []
@@ -9721,9 +10774,9 @@
             "home_team": "NE",
             "away_team": "MIA",
             "predicted_winner": "NE",
-            "win_prob_home": 0.627,
-            "win_prob_away": 0.373,
-            "predicted_spread": 4.2,
+            "win_prob_home": 0.707,
+            "win_prob_away": 0.293,
+            "predicted_spread": 7.0,
             "key_players": {
               "home": [],
               "away": []
@@ -9734,9 +10787,9 @@
             "home_team": "NO",
             "away_team": "TB",
             "predicted_winner": "TB",
-            "win_prob_home": 0.417,
-            "win_prob_away": 0.583,
-            "predicted_spread": -2.6,
+            "win_prob_home": 0.5,
+            "win_prob_away": 0.5,
+            "predicted_spread": 0.0,
             "key_players": {
               "home": [],
               "away": []
@@ -9747,9 +10800,9 @@
             "home_team": "NYG",
             "away_team": "PHI",
             "predicted_winner": "NYG",
-            "win_prob_home": 0.661,
-            "win_prob_away": 0.339,
-            "predicted_spread": 5.3,
+            "win_prob_home": 0.65,
+            "win_prob_away": 0.35,
+            "predicted_spread": 4.9,
             "key_players": {
               "home": [],
               "away": []
@@ -9760,9 +10813,9 @@
             "home_team": "WAS",
             "away_team": "DAL",
             "predicted_winner": "WAS",
-            "win_prob_home": 0.56,
-            "win_prob_away": 0.44,
-            "predicted_spread": 1.9,
+            "win_prob_home": 0.563,
+            "win_prob_away": 0.437,
+            "predicted_spread": 2.0,
             "key_players": {
               "home": [],
               "away": []
@@ -9777,49 +10830,49 @@
           {
             "division": "AFC East",
             "leader": "BUF",
-            "wins": 8,
+            "wins": 10,
             "losses": 1
           },
           {
             "division": "AFC North",
             "leader": "CIN",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "AFC South",
             "leader": "JAX",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "AFC West",
             "leader": "DEN",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "NFC East",
             "leader": "NYG",
-            "wins": 5,
+            "wins": 7,
             "losses": 3
           },
           {
             "division": "NFC North",
-            "leader": "DET",
-            "wins": 7,
+            "leader": "CHI",
+            "wins": 9,
             "losses": 2
           },
           {
             "division": "NFC South",
             "leader": "CAR",
-            "wins": 4,
+            "wins": 6,
             "losses": 5
           },
           {
             "division": "NFC West",
             "leader": "SF",
-            "wins": 8,
+            "wins": 10,
             "losses": 1
           }
         ],
@@ -9843,49 +10896,49 @@
           {
             "division": "AFC East",
             "leader": "BUF",
-            "wins": 8,
+            "wins": 10,
             "losses": 1
           },
           {
             "division": "AFC North",
             "leader": "CIN",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "AFC South",
             "leader": "JAX",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "AFC West",
             "leader": "DEN",
-            "wins": 7,
-            "losses": 2
+            "wins": 8,
+            "losses": 3
           },
           {
             "division": "NFC East",
             "leader": "NYG",
-            "wins": 5,
+            "wins": 7,
             "losses": 3
           },
           {
             "division": "NFC North",
-            "leader": "DET",
-            "wins": 7,
+            "leader": "CHI",
+            "wins": 9,
             "losses": 2
           },
           {
             "division": "NFC South",
             "leader": "CAR",
-            "wins": 4,
+            "wins": 6,
             "losses": 5
           },
           {
             "division": "NFC West",
             "leader": "SF",
-            "wins": 8,
+            "wins": 10,
             "losses": 1
           }
         ],

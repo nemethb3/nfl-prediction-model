@@ -2,7 +2,7 @@
   "season": 2026,
   "award": "MVP",
   "is_preseason": false,
-  "methodology_note": "Real weeks 1-10 use each candidate's REAL nflreadpy box score (passing/rushing yards exact, TDs as real counts) in place of that week's preseason prediction; remaining weeks stay projected (real fantasy-industry 'rest-of-season' convention) - each real candidate's real full-season stat total (player_props_2026.json, summed across all 18 real weeks) is z-scored against the real historical MVP-winner profile (11 real seasons, 2015-2025 - see award_winner_profiles.json), blended 60/40 with a real team-strength z-score (this team's real projected wins - itself in-season-recalibrated, see recalibrate_2026_elo.py - vs. the real historical MVP-winning teams' average). 'relative_share_pct' is a real softmax of that composite score across the real top-15 ranked candidates (not the full ~390-player pool, which would dilute every real contender's share toward 0% and stop being interpretable), NOT a calibrated win probability - no real historical voting-share data exists to fit a true probability against (Pro-Football-Reference blocks direct scraping). Read it as a relative ranking strength. Real, disclosed limitation: the historical profile is fit on only 11 real seasons - a real, small sample.",
+  "methodology_note": "Real weeks 1-12 use each candidate's REAL nflreadpy box score (passing/rushing yards exact, TDs as real counts) in place of that week's preseason prediction; remaining weeks stay projected (real fantasy-industry 'rest-of-season' convention) - each real candidate's real full-season stat total (player_props_2026.json, summed across all 18 real weeks) is z-scored against the real historical MVP-winner profile (11 real seasons, 2015-2025 - see award_winner_profiles.json), blended 60/40 with a real team-strength z-score (this team's real projected wins - itself in-season-recalibrated, see recalibrate_2026_elo.py - vs. the real historical MVP-winning teams' average). 'relative_share_pct' is a real softmax of that composite score across the real top-15 ranked candidates (not the full ~390-player pool, which would dilute every real contender's share toward 0% and stop being interpretable), NOT a calibrated win probability - no real historical voting-share data exists to fit a true probability against (Pro-Football-Reference blocks direct scraping). Read it as a relative ranking strength. Real, disclosed limitation: the historical profile is fit on only 11 real seasons - a real, small sample.",
   "candidates": [
     {
       "player_id": "00-0034857",
@@ -10,14 +10,14 @@
       "position": "QB",
       "team": "BUF",
       "projected_season_stats": {
-        "passing_yards": 4102.1,
-        "passing_tds": 19.9,
-        "rushing_yards": 290.0,
-        "rushing_tds": 14.2
+        "passing_yards": 4008.7,
+        "passing_tds": 19.2,
+        "rushing_yards": 333.0,
+        "rushing_tds": 13.4
       },
       "team_projected_wins": 9.9,
-      "composite_score": -1.287,
-      "relative_share_pct": 11.77
+      "composite_score": -1.332,
+      "relative_share_pct": 10.96
     },
     {
       "player_id": "00-0033106",
@@ -25,14 +25,14 @@
       "position": "QB",
       "team": "DET",
       "projected_season_stats": {
-        "passing_yards": 4471.1,
-        "passing_tds": 24.5,
-        "rushing_yards": 23.0,
-        "rushing_tds": 1.8
+        "passing_yards": 4548.3,
+        "passing_tds": 25.9,
+        "rushing_yards": 45.0,
+        "rushing_tds": 1.6
       },
       "team_projected_wins": 9.8,
-      "composite_score": -1.675,
-      "relative_share_pct": 7.99
+      "composite_score": -1.628,
+      "relative_share_pct": 8.15
     },
     {
       "player_id": "00-0037834",
@@ -40,29 +40,14 @@
       "position": "QB",
       "team": "SF",
       "projected_season_stats": {
-        "passing_yards": 4460.0,
-        "passing_tds": 26.9,
+        "passing_yards": 4458.4,
+        "passing_tds": 29.1,
         "rushing_yards": 222.0,
-        "rushing_tds": 3.2
+        "rushing_tds": 3.1
       },
       "team_projected_wins": 9.2,
-      "composite_score": -1.73,
-      "relative_share_pct": 7.56
-    },
-    {
-      "player_id": "00-0029604",
-      "player_name": "Kirk Cousins",
-      "position": "QB",
-      "team": "MIN",
-      "projected_season_stats": {
-        "passing_yards": 4208.7,
-        "passing_tds": 26.5,
-        "rushing_yards": 18.0,
-        "rushing_tds": 3.0
-      },
-      "team_projected_wins": 9.4,
-      "composite_score": -1.811,
-      "relative_share_pct": 6.97
+      "composite_score": -1.694,
+      "relative_share_pct": 7.63
     },
     {
       "player_id": "00-0039163",
@@ -70,29 +55,14 @@
       "position": "QB",
       "team": "HOU",
       "projected_season_stats": {
-        "passing_yards": 4303.3,
-        "passing_tds": 25.0,
-        "rushing_yards": 120.0,
-        "rushing_tds": 1.9
+        "passing_yards": 4366.4,
+        "passing_tds": 28.4,
+        "rushing_yards": 174.0,
+        "rushing_tds": 1.6
       },
       "team_projected_wins": 9.4,
-      "composite_score": -1.816,
-      "relative_share_pct": 6.94
-    },
-    {
-      "player_id": "00-0026498",
-      "player_name": "Matthew Stafford",
-      "position": "QB",
-      "team": "LA",
-      "projected_season_stats": {
-        "passing_yards": 4537.9,
-        "passing_tds": 25.0,
-        "rushing_yards": 17.0,
-        "rushing_tds": 0.6
-      },
-      "team_projected_wins": 9.4,
-      "composite_score": -1.843,
-      "relative_share_pct": 6.75
+      "composite_score": -1.721,
+      "relative_share_pct": 7.43
     },
     {
       "player_id": "00-0036442",
@@ -100,14 +70,44 @@
       "position": "QB",
       "team": "CIN",
       "projected_season_stats": {
-        "passing_yards": 4809.2,
-        "passing_tds": 33.9,
-        "rushing_yards": 85.0,
-        "rushing_tds": 4.1
+        "passing_yards": 4736.4,
+        "passing_tds": 35.1,
+        "rushing_yards": 119.0,
+        "rushing_tds": 4.8
       },
       "team_projected_wins": 8.4,
-      "composite_score": -1.848,
-      "relative_share_pct": 6.72
+      "composite_score": -1.803,
+      "relative_share_pct": 6.85
+    },
+    {
+      "player_id": "00-0029604",
+      "player_name": "Kirk Cousins",
+      "position": "QB",
+      "team": "MIN",
+      "projected_season_stats": {
+        "passing_yards": 4134.9,
+        "passing_tds": 25.9,
+        "rushing_yards": 16.0,
+        "rushing_tds": 2.8
+      },
+      "team_projected_wins": 9.4,
+      "composite_score": -1.849,
+      "relative_share_pct": 6.54
+    },
+    {
+      "player_id": "00-0026498",
+      "player_name": "Matthew Stafford",
+      "position": "QB",
+      "team": "LA",
+      "projected_season_stats": {
+        "passing_yards": 4396.5,
+        "passing_tds": 24.2,
+        "rushing_yards": 17.0,
+        "rushing_tds": 0.5
+      },
+      "team_projected_wins": 9.4,
+      "composite_score": -1.896,
+      "relative_share_pct": 6.24
     },
     {
       "player_id": "00-0036971",
@@ -115,14 +115,14 @@
       "position": "QB",
       "team": "JAX",
       "projected_season_stats": {
-        "passing_yards": 4532.5,
-        "passing_tds": 28.0,
-        "rushing_yards": 106.0,
-        "rushing_tds": 1.9
+        "passing_yards": 4517.9,
+        "passing_tds": 27.2,
+        "rushing_yards": 114.0,
+        "rushing_tds": 2.3
       },
       "team_projected_wins": 8.9,
-      "composite_score": -1.901,
-      "relative_share_pct": 6.37
+      "composite_score": -1.9,
+      "relative_share_pct": 6.21
     },
     {
       "player_id": "00-0033873",
@@ -130,28 +130,28 @@
       "position": "QB",
       "team": "KC",
       "projected_season_stats": {
-        "passing_yards": 4330.2,
-        "passing_tds": 25.8,
-        "rushing_yards": 100.0,
-        "rushing_tds": 2.0
+        "passing_yards": 4331.5,
+        "passing_tds": 27.1,
+        "rushing_yards": 102.0,
+        "rushing_tds": 1.7
       },
       "team_projected_wins": 9.0,
-      "composite_score": -1.95,
-      "relative_share_pct": 6.07
+      "composite_score": -1.934,
+      "relative_share_pct": 6.0
     },
     {
-      "player_id": "00-0036264",
-      "player_name": "Jordan Love",
+      "player_id": "00-0034869",
+      "player_name": "Sam Darnold",
       "position": "QB",
-      "team": "GB",
+      "team": "SEA",
       "projected_season_stats": {
-        "passing_yards": 4313.7,
-        "passing_tds": 25.3,
-        "rushing_yards": 23.0,
-        "rushing_tds": 2.7
+        "passing_yards": 3500.6,
+        "passing_tds": 18.0,
+        "rushing_yards": 98.0,
+        "rushing_tds": 1.0
       },
-      "team_projected_wins": 9.0,
-      "composite_score": -1.972,
+      "team_projected_wins": 10.0,
+      "composite_score": -1.945,
       "relative_share_pct": 5.94
     }
   ]

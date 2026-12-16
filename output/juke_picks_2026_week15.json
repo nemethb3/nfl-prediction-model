@@ -1,0 +1,15 @@
+{
+  "submission": {
+    "season": 2026,
+    "week": 15,
+    "generated_at": "2026-12-16T23:12:23.105366+00:00",
+    "run_id": "4ea4fdb4344a",
+    "model_version": "9dc90c7",
+    "spread_convention": "sportsbook (negative = favorite)",
+    "settlement": "polymarket market odds",
+    "price_source": "ESPN no-vig proxy for Polymarket",
+    "total_credits": 1000,
+    "credits_allocated": 0
+  },
+  "picks": []
+}

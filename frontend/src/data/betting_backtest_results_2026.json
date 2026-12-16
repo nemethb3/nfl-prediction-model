@@ -1213,6 +1213,116 @@
           "result": "loss",
           "actual_winner": "SF",
           "pnl_units": -1.0
+        },
+        {
+          "week": 13,
+          "matchup": "DET @ ATL",
+          "bet_team": "DET",
+          "bet_side": "away",
+          "odds": -245.0,
+          "result": "win",
+          "actual_winner": "DET",
+          "pnl_units": 0.408
+        },
+        {
+          "week": 13,
+          "matchup": "JAX @ CHI",
+          "bet_team": "JAX",
+          "bet_side": "away",
+          "odds": 139.0,
+          "result": "loss",
+          "actual_winner": "CHI",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 13,
+          "matchup": "CIN @ CLE",
+          "bet_team": "CLE",
+          "bet_side": "home",
+          "odds": 282.0,
+          "result": "win",
+          "actual_winner": "CLE",
+          "pnl_units": 2.82
+        },
+        {
+          "week": 13,
+          "matchup": "GB @ NO",
+          "bet_team": "NO",
+          "bet_side": "home",
+          "odds": 228.0,
+          "result": "loss",
+          "actual_winner": "GB",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 13,
+          "matchup": "SF @ NYG",
+          "bet_team": "NYG",
+          "bet_side": "home",
+          "odds": 241.0,
+          "result": "loss",
+          "actual_winner": "SF",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 13,
+          "matchup": "LAC @ TB",
+          "bet_team": "TB",
+          "bet_side": "home",
+          "odds": -297.0,
+          "result": "win",
+          "actual_winner": "TB",
+          "pnl_units": 0.337
+        },
+        {
+          "week": 13,
+          "matchup": "PHI @ ARI",
+          "bet_team": "ARI",
+          "bet_side": "home",
+          "odds": 183.0,
+          "result": "win",
+          "actual_winner": "ARI",
+          "pnl_units": 1.83
+        },
+        {
+          "week": 13,
+          "matchup": "MIA @ DEN",
+          "bet_team": "MIA",
+          "bet_side": "away",
+          "odds": 810.0,
+          "result": "loss",
+          "actual_winner": "DEN",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 13,
+          "matchup": "CAR @ MIN",
+          "bet_team": "CAR",
+          "bet_side": "away",
+          "odds": 261.0,
+          "result": "loss",
+          "actual_winner": "MIN",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 13,
+          "matchup": "BUF @ NE",
+          "bet_team": "NE",
+          "bet_side": "home",
+          "odds": 374.0,
+          "result": "win",
+          "actual_winner": "NE",
+          "pnl_units": 3.74
+        },
+        {
+          "week": 13,
+          "matchup": "DAL @ SEA",
+          "bet_team": "DAL",
+          "bet_side": "away",
+          "odds": 236.0,
+          "result": "loss",
+          "actual_winner": "SEA",
+          "pnl_units": -1.0
         }
       ],
       "weekly_summary": {
@@ -1303,16 +1413,24 @@
           "pushes": 0,
           "win_pct": 25.0,
           "pnl_units": -4.996
+        },
+        "13": {
+          "total_bets": 11,
+          "wins": 5,
+          "losses": 6,
+          "pushes": 0,
+          "win_pct": 45.5,
+          "pnl_units": 3.135
         }
       },
       "season_summary": {
-        "total_bets": 121,
-        "wins": 42,
-        "losses": 79,
+        "total_bets": 132,
+        "wins": 47,
+        "losses": 85,
         "pushes": 0,
-        "win_pct": 34.7,
-        "pnl_units": -13.796,
-        "roi_pct": -11.4
+        "win_pct": 35.6,
+        "pnl_units": -10.661,
+        "roi_pct": -8.08
       }
     },
     "ats": {
@@ -2526,6 +2644,116 @@
           "result": "loss",
           "actual_winner": "SF",
           "pnl_units": -1.0
+        },
+        {
+          "week": 13,
+          "matchup": "DET @ ATL",
+          "bet_team": "DET",
+          "bet_side": "away",
+          "odds": -105.0,
+          "result": "win",
+          "actual_winner": "DET",
+          "pnl_units": 0.952
+        },
+        {
+          "week": 13,
+          "matchup": "JAX @ CHI",
+          "bet_team": "JAX",
+          "bet_side": "away",
+          "odds": -107.0,
+          "result": "loss",
+          "actual_winner": "CHI",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 13,
+          "matchup": "CIN @ CLE",
+          "bet_team": "CLE",
+          "bet_side": "home",
+          "odds": -107.0,
+          "result": "win",
+          "actual_winner": "CLE",
+          "pnl_units": 0.935
+        },
+        {
+          "week": 13,
+          "matchup": "GB @ NO",
+          "bet_team": "NO",
+          "bet_side": "home",
+          "odds": 102.0,
+          "result": "loss",
+          "actual_winner": "GB",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 13,
+          "matchup": "SF @ NYG",
+          "bet_team": "NYG",
+          "bet_side": "home",
+          "odds": -112.0,
+          "result": "loss",
+          "actual_winner": "SF",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 13,
+          "matchup": "LAC @ TB",
+          "bet_team": "TB",
+          "bet_side": "home",
+          "odds": -113.0,
+          "result": "win",
+          "actual_winner": "TB",
+          "pnl_units": 0.885
+        },
+        {
+          "week": 13,
+          "matchup": "PHI @ ARI",
+          "bet_team": "ARI",
+          "bet_side": "home",
+          "odds": -110.0,
+          "result": "win",
+          "actual_winner": "ARI",
+          "pnl_units": 0.909
+        },
+        {
+          "week": 13,
+          "matchup": "MIA @ DEN",
+          "bet_team": "MIA",
+          "bet_side": "away",
+          "odds": -107.0,
+          "result": "loss",
+          "actual_winner": "DEN",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 13,
+          "matchup": "CAR @ MIN",
+          "bet_team": "CAR",
+          "bet_side": "away",
+          "odds": -109.0,
+          "result": "loss",
+          "actual_winner": "MIN",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 13,
+          "matchup": "BUF @ NE",
+          "bet_team": "NE",
+          "bet_side": "home",
+          "odds": -106.0,
+          "result": "win",
+          "actual_winner": "NE",
+          "pnl_units": 0.943
+        },
+        {
+          "week": 13,
+          "matchup": "DAL @ SEA",
+          "bet_team": "DAL",
+          "bet_side": "away",
+          "odds": -105.0,
+          "result": "loss",
+          "actual_winner": "SEA",
+          "pnl_units": -1.0
         }
       ],
       "weekly_summary": {
@@ -2616,16 +2844,24 @@
           "pushes": 0,
           "win_pct": 25.0,
           "pnl_units": -6.301
+        },
+        "13": {
+          "total_bets": 11,
+          "wins": 5,
+          "losses": 6,
+          "pushes": 0,
+          "win_pct": 45.5,
+          "pnl_units": -1.376
         }
       },
       "season_summary": {
-        "total_bets": 121,
-        "wins": 53,
-        "losses": 64,
+        "total_bets": 132,
+        "wins": 58,
+        "losses": 70,
         "pushes": 4,
         "win_pct": 45.3,
-        "pnl_units": -15.966,
-        "roi_pct": -13.65
+        "pnl_units": -17.342,
+        "roi_pct": -13.55
       }
     }
   },
@@ -4073,6 +4309,126 @@
           "result": "win",
           "actual_winner": "SF",
           "pnl_units": 0.617
+        },
+        {
+          "week": 13,
+          "matchup": "DET @ ATL",
+          "bet_team": "DET",
+          "bet_side": "away",
+          "odds": -245.0,
+          "result": "win",
+          "actual_winner": "DET",
+          "pnl_units": 0.408
+        },
+        {
+          "week": 13,
+          "matchup": "JAX @ CHI",
+          "bet_team": "CHI",
+          "bet_side": "home",
+          "odds": -165.0,
+          "result": "win",
+          "actual_winner": "CHI",
+          "pnl_units": 0.606
+        },
+        {
+          "week": 13,
+          "matchup": "CIN @ CLE",
+          "bet_team": "CIN",
+          "bet_side": "away",
+          "odds": -352.0,
+          "result": "loss",
+          "actual_winner": "CLE",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 13,
+          "matchup": "GB @ NO",
+          "bet_team": "GB",
+          "bet_side": "away",
+          "odds": -279.0,
+          "result": "win",
+          "actual_winner": "GB",
+          "pnl_units": 0.358
+        },
+        {
+          "week": 13,
+          "matchup": "SF @ NYG",
+          "bet_team": "SF",
+          "bet_side": "away",
+          "odds": -295.0,
+          "result": "win",
+          "actual_winner": "SF",
+          "pnl_units": 0.339
+        },
+        {
+          "week": 13,
+          "matchup": "LAC @ TB",
+          "bet_team": "TB",
+          "bet_side": "home",
+          "odds": -297.0,
+          "result": "win",
+          "actual_winner": "TB",
+          "pnl_units": 0.337
+        },
+        {
+          "week": 13,
+          "matchup": "PHI @ ARI",
+          "bet_team": "PHI",
+          "bet_side": "away",
+          "odds": -220.0,
+          "result": "loss",
+          "actual_winner": "ARI",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 13,
+          "matchup": "MIA @ DEN",
+          "bet_team": "DEN",
+          "bet_side": "home",
+          "odds": -1380.0,
+          "result": "win",
+          "actual_winner": "DEN",
+          "pnl_units": 0.072
+        },
+        {
+          "week": 13,
+          "matchup": "CAR @ MIN",
+          "bet_team": "MIN",
+          "bet_side": "home",
+          "odds": -323.0,
+          "result": "win",
+          "actual_winner": "MIN",
+          "pnl_units": 0.31
+        },
+        {
+          "week": 13,
+          "matchup": "BUF @ NE",
+          "bet_team": "BUF",
+          "bet_side": "away",
+          "odds": -486.0,
+          "result": "loss",
+          "actual_winner": "NE",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 13,
+          "matchup": "HOU @ PIT",
+          "bet_team": "HOU",
+          "bet_side": "away",
+          "odds": -135.0,
+          "result": "loss",
+          "actual_winner": "PIT",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 13,
+          "matchup": "DAL @ SEA",
+          "bet_team": "SEA",
+          "bet_side": "home",
+          "odds": -289.0,
+          "result": "win",
+          "actual_winner": "SEA",
+          "pnl_units": 0.346
         }
       ],
       "weekly_summary": {
@@ -4163,16 +4519,24 @@
           "pushes": 0,
           "win_pct": 75.0,
           "pnl_units": -0.436
+        },
+        "13": {
+          "total_bets": 12,
+          "wins": 8,
+          "losses": 4,
+          "pushes": 0,
+          "win_pct": 66.7,
+          "pnl_units": -1.224
         }
       },
       "season_summary": {
-        "total_bets": 144,
-        "wins": 97,
-        "losses": 47,
+        "total_bets": 156,
+        "wins": 105,
+        "losses": 51,
         "pushes": 0,
-        "win_pct": 67.4,
-        "pnl_units": -2.029,
-        "roi_pct": -1.41
+        "win_pct": 67.3,
+        "pnl_units": -3.253,
+        "roi_pct": -2.09
       }
     },
     "ats": {
@@ -5616,6 +5980,126 @@
           "result": "win",
           "actual_winner": "SF",
           "pnl_units": 0.893
+        },
+        {
+          "week": 13,
+          "matchup": "DET @ ATL",
+          "bet_team": "DET",
+          "bet_side": "away",
+          "odds": -105.0,
+          "result": "win",
+          "actual_winner": "DET",
+          "pnl_units": 0.952
+        },
+        {
+          "week": 13,
+          "matchup": "JAX @ CHI",
+          "bet_team": "CHI",
+          "bet_side": "home",
+          "odds": -113.0,
+          "result": "win",
+          "actual_winner": "CHI",
+          "pnl_units": 0.885
+        },
+        {
+          "week": 13,
+          "matchup": "CIN @ CLE",
+          "bet_team": "CIN",
+          "bet_side": "away",
+          "odds": -113.0,
+          "result": "loss",
+          "actual_winner": "CLE",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 13,
+          "matchup": "GB @ NO",
+          "bet_team": "GB",
+          "bet_side": "away",
+          "odds": -122.0,
+          "result": "win",
+          "actual_winner": "GB",
+          "pnl_units": 0.82
+        },
+        {
+          "week": 13,
+          "matchup": "SF @ NYG",
+          "bet_team": "SF",
+          "bet_side": "away",
+          "odds": -107.0,
+          "result": "win",
+          "actual_winner": "SF",
+          "pnl_units": 0.935
+        },
+        {
+          "week": 13,
+          "matchup": "LAC @ TB",
+          "bet_team": "TB",
+          "bet_side": "home",
+          "odds": -113.0,
+          "result": "win",
+          "actual_winner": "TB",
+          "pnl_units": 0.885
+        },
+        {
+          "week": 13,
+          "matchup": "PHI @ ARI",
+          "bet_team": "PHI",
+          "bet_side": "away",
+          "odds": -110.0,
+          "result": "loss",
+          "actual_winner": "ARI",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 13,
+          "matchup": "MIA @ DEN",
+          "bet_team": "DEN",
+          "bet_side": "home",
+          "odds": -112.0,
+          "result": "win",
+          "actual_winner": "DEN",
+          "pnl_units": 0.893
+        },
+        {
+          "week": 13,
+          "matchup": "CAR @ MIN",
+          "bet_team": "MIN",
+          "bet_side": "home",
+          "odds": -110.0,
+          "result": "win",
+          "actual_winner": "MIN",
+          "pnl_units": 0.909
+        },
+        {
+          "week": 13,
+          "matchup": "BUF @ NE",
+          "bet_team": "BUF",
+          "bet_side": "away",
+          "odds": -113.0,
+          "result": "loss",
+          "actual_winner": "NE",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 13,
+          "matchup": "HOU @ PIT",
+          "bet_team": "HOU",
+          "bet_side": "away",
+          "odds": -114.0,
+          "result": "loss",
+          "actual_winner": "PIT",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 13,
+          "matchup": "DAL @ SEA",
+          "bet_team": "SEA",
+          "bet_side": "home",
+          "odds": -115.0,
+          "result": "win",
+          "actual_winner": "SEA",
+          "pnl_units": 0.87
         }
       ],
       "weekly_summary": {
@@ -5706,16 +6190,24 @@
           "pushes": 0,
           "win_pct": 58.3,
           "pnl_units": 1.451
+        },
+        "13": {
+          "total_bets": 12,
+          "wins": 8,
+          "losses": 4,
+          "pushes": 0,
+          "win_pct": 66.7,
+          "pnl_units": 3.149
         }
       },
       "season_summary": {
-        "total_bets": 144,
-        "wins": 71,
-        "losses": 68,
+        "total_bets": 156,
+        "wins": 79,
+        "losses": 72,
         "pushes": 5,
-        "win_pct": 51.1,
-        "pnl_units": -3.181,
-        "roi_pct": -2.29
+        "win_pct": 52.3,
+        "pnl_units": -0.032,
+        "roi_pct": -0.02
       }
     }
   },
@@ -7163,6 +7655,126 @@
           "result": "loss",
           "actual_winner": "SF",
           "pnl_units": -1.0
+        },
+        {
+          "week": 13,
+          "matchup": "DET @ ATL",
+          "bet_team": "ATL",
+          "bet_side": "home",
+          "odds": 202.0,
+          "result": "loss",
+          "actual_winner": "DET",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 13,
+          "matchup": "JAX @ CHI",
+          "bet_team": "JAX",
+          "bet_side": "away",
+          "odds": 139.0,
+          "result": "loss",
+          "actual_winner": "CHI",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 13,
+          "matchup": "CIN @ CLE",
+          "bet_team": "CLE",
+          "bet_side": "home",
+          "odds": 282.0,
+          "result": "win",
+          "actual_winner": "CLE",
+          "pnl_units": 2.82
+        },
+        {
+          "week": 13,
+          "matchup": "GB @ NO",
+          "bet_team": "NO",
+          "bet_side": "home",
+          "odds": 228.0,
+          "result": "loss",
+          "actual_winner": "GB",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 13,
+          "matchup": "SF @ NYG",
+          "bet_team": "NYG",
+          "bet_side": "home",
+          "odds": 241.0,
+          "result": "loss",
+          "actual_winner": "SF",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 13,
+          "matchup": "LAC @ TB",
+          "bet_team": "LAC",
+          "bet_side": "away",
+          "odds": 242.0,
+          "result": "loss",
+          "actual_winner": "TB",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 13,
+          "matchup": "PHI @ ARI",
+          "bet_team": "ARI",
+          "bet_side": "home",
+          "odds": 183.0,
+          "result": "win",
+          "actual_winner": "ARI",
+          "pnl_units": 1.83
+        },
+        {
+          "week": 13,
+          "matchup": "MIA @ DEN",
+          "bet_team": "MIA",
+          "bet_side": "away",
+          "odds": 810.0,
+          "result": "loss",
+          "actual_winner": "DEN",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 13,
+          "matchup": "CAR @ MIN",
+          "bet_team": "CAR",
+          "bet_side": "away",
+          "odds": 261.0,
+          "result": "loss",
+          "actual_winner": "MIN",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 13,
+          "matchup": "BUF @ NE",
+          "bet_team": "NE",
+          "bet_side": "home",
+          "odds": 374.0,
+          "result": "win",
+          "actual_winner": "NE",
+          "pnl_units": 3.74
+        },
+        {
+          "week": 13,
+          "matchup": "HOU @ PIT",
+          "bet_team": "PIT",
+          "bet_side": "home",
+          "odds": 115.0,
+          "result": "win",
+          "actual_winner": "PIT",
+          "pnl_units": 1.15
+        },
+        {
+          "week": 13,
+          "matchup": "DAL @ SEA",
+          "bet_team": "DAL",
+          "bet_side": "away",
+          "odds": 236.0,
+          "result": "loss",
+          "actual_winner": "SEA",
+          "pnl_units": -1.0
         }
       ],
       "weekly_summary": {
@@ -7253,16 +7865,24 @@
           "pushes": 0,
           "win_pct": 25.0,
           "pnl_units": -3.55
+        },
+        "13": {
+          "total_bets": 12,
+          "wins": 4,
+          "losses": 8,
+          "pushes": 0,
+          "win_pct": 33.3,
+          "pnl_units": 1.54
         }
       },
       "season_summary": {
-        "total_bets": 144,
-        "wins": 47,
-        "losses": 97,
+        "total_bets": 156,
+        "wins": 51,
+        "losses": 105,
         "pushes": 0,
-        "win_pct": 32.6,
-        "pnl_units": -14.996,
-        "roi_pct": -10.41
+        "win_pct": 32.7,
+        "pnl_units": -13.456,
+        "roi_pct": -8.63
       }
     },
     "ats": {
@@ -8706,6 +9326,126 @@
           "result": "loss",
           "actual_winner": "SF",
           "pnl_units": -1.0
+        },
+        {
+          "week": 13,
+          "matchup": "DET @ ATL",
+          "bet_team": "ATL",
+          "bet_side": "home",
+          "odds": -115.0,
+          "result": "loss",
+          "actual_winner": "DET",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 13,
+          "matchup": "JAX @ CHI",
+          "bet_team": "JAX",
+          "bet_side": "away",
+          "odds": -107.0,
+          "result": "loss",
+          "actual_winner": "CHI",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 13,
+          "matchup": "CIN @ CLE",
+          "bet_team": "CLE",
+          "bet_side": "home",
+          "odds": -107.0,
+          "result": "win",
+          "actual_winner": "CLE",
+          "pnl_units": 0.935
+        },
+        {
+          "week": 13,
+          "matchup": "GB @ NO",
+          "bet_team": "NO",
+          "bet_side": "home",
+          "odds": 102.0,
+          "result": "loss",
+          "actual_winner": "GB",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 13,
+          "matchup": "SF @ NYG",
+          "bet_team": "NYG",
+          "bet_side": "home",
+          "odds": -112.0,
+          "result": "loss",
+          "actual_winner": "SF",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 13,
+          "matchup": "LAC @ TB",
+          "bet_team": "LAC",
+          "bet_side": "away",
+          "odds": -107.0,
+          "result": "loss",
+          "actual_winner": "TB",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 13,
+          "matchup": "PHI @ ARI",
+          "bet_team": "ARI",
+          "bet_side": "home",
+          "odds": -110.0,
+          "result": "win",
+          "actual_winner": "ARI",
+          "pnl_units": 0.909
+        },
+        {
+          "week": 13,
+          "matchup": "MIA @ DEN",
+          "bet_team": "MIA",
+          "bet_side": "away",
+          "odds": -107.0,
+          "result": "loss",
+          "actual_winner": "DEN",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 13,
+          "matchup": "CAR @ MIN",
+          "bet_team": "CAR",
+          "bet_side": "away",
+          "odds": -109.0,
+          "result": "loss",
+          "actual_winner": "MIN",
+          "pnl_units": -1.0
+        },
+        {
+          "week": 13,
+          "matchup": "BUF @ NE",
+          "bet_team": "NE",
+          "bet_side": "home",
+          "odds": -106.0,
+          "result": "win",
+          "actual_winner": "NE",
+          "pnl_units": 0.943
+        },
+        {
+          "week": 13,
+          "matchup": "HOU @ PIT",
+          "bet_team": "PIT",
+          "bet_side": "home",
+          "odds": -105.0,
+          "result": "win",
+          "actual_winner": "PIT",
+          "pnl_units": 0.952
+        },
+        {
+          "week": 13,
+          "matchup": "DAL @ SEA",
+          "bet_team": "DAL",
+          "bet_side": "away",
+          "odds": -105.0,
+          "result": "loss",
+          "actual_winner": "SEA",
+          "pnl_units": -1.0
         }
       ],
       "weekly_summary": {
@@ -8796,19 +9536,27 @@
           "pushes": 0,
           "win_pct": 41.7,
           "pnl_units": -2.44
+        },
+        "13": {
+          "total_bets": 12,
+          "wins": 4,
+          "losses": 8,
+          "pushes": 0,
+          "win_pct": 33.3,
+          "pnl_units": -4.261
         }
       },
       "season_summary": {
-        "total_bets": 144,
-        "wins": 68,
-        "losses": 71,
+        "total_bets": 156,
+        "wins": 72,
+        "losses": 79,
         "pushes": 5,
-        "win_pct": 48.9,
-        "pnl_units": -9.112,
-        "roi_pct": -6.56
+        "win_pct": 47.7,
+        "pnl_units": -13.373,
+        "roi_pct": -8.86
       }
     }
   },
-  "real_odds_coverage_note": "144/179 real completed 2026 games had a real, joined ESPN closing-line spread + moneyline (see join_espn_odds_2026.py) - only those are bet here. Coverage grows weekly as more games complete and more real odds get collected.",
+  "real_odds_coverage_note": "156/208 real completed 2026 games had a real, joined ESPN closing-line spread + moneyline (see join_espn_odds_2026.py) - only those are bet here. Coverage grows weekly as more games complete and more real odds get collected.",
   "ats_juice_assumption": "Standard -110 both sides (see betting_backtest_2026.py docstring) - ESPN's already-collected 2026 odds don't include a captured per-side spread price."
 }

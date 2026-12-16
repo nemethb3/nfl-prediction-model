@@ -1,39 +1,39 @@
 {
   "season_summary": {
     "games": {
-      "total_games": 179,
-      "correct_predictions": 114,
-      "accuracy_pct": 63.7,
-      "mae_spread": 9.85,
-      "vs_vegas_spread": 9.5,
-      "vs_vegas_coverage": "144/179 completed games had a real, joined ESPN closing-line spread (see join_espn_odds_2026.py)"
+      "total_games": 208,
+      "correct_predictions": 134,
+      "accuracy_pct": 64.4,
+      "mae_spread": 9.9,
+      "vs_vegas_spread": 9.51,
+      "vs_vegas_coverage": "156/208 completed games had a real, joined ESPN closing-line spread (see join_espn_odds_2026.py)"
     },
     "fantasy": {
       "QB": {
-        "correlation": 0.686,
-        "mae": 4.96,
-        "samples": 628
+        "correlation": 0.675,
+        "mae": 5.06,
+        "samples": 676
       },
       "RB": {
-        "correlation": 0.687,
-        "mae": 3.9,
-        "samples": 1283
+        "correlation": 0.684,
+        "mae": 3.88,
+        "samples": 1385
       },
       "WR": {
-        "correlation": 0.492,
-        "mae": 6.17,
-        "samples": 1661
+        "correlation": 0.481,
+        "mae": 6.21,
+        "samples": 1793
       },
       "TE": {
-        "correlation": 0.506,
-        "mae": 3.9,
-        "samples": 816
+        "correlation": 0.517,
+        "mae": 3.8,
+        "samples": 882
       }
     },
     "season_projections": null,
     "season_projections_note": "Not available yet: the 2026 season is still in progress, so there is no real final outcome to score the season projections against. This section reappears once the real season ends.",
     "betting": {
-      "moneyline_accuracy_pct": 63.7,
+      "moneyline_accuracy_pct": 64.4,
       "note": "Spread coverage betting tested via edge_detection.py on 2015-2025 data: -36% ROI (real finding, not pursued). Moneyline accuracy above is the only real prediction this model's win-probability output makes. See the Betting Analysis page for a real, in-season ATS/moneyline backtest using the real ESPN odds captured for 2026 so far."
     }
   },
@@ -408,6 +408,51 @@
       },
       "betting": {
         "moneyline_accuracy_pct": 62.5
+      }
+    },
+    {
+      "week": 13,
+      "games": {
+        "correct": 9,
+        "total": 14,
+        "accuracy_pct": 64.3,
+        "mae_spread": 10.18,
+        "vs_vegas_mae": 9.67
+      },
+      "fantasy": {
+        "QB": {
+          "correlation": 0.509,
+          "mae": 6.39
+        },
+        "RB": {
+          "correlation": 0.648,
+          "mae": 3.61
+        },
+        "WR": {
+          "correlation": 0.353,
+          "mae": 6.67
+        },
+        "TE": {
+          "correlation": 0.71,
+          "mae": 2.62
+        }
+      },
+      "betting": {
+        "moneyline_accuracy_pct": 64.3
+      }
+    },
+    {
+      "week": 14,
+      "games": {
+        "correct": 11,
+        "total": 15,
+        "accuracy_pct": 73.3,
+        "mae_spread": 10.24,
+        "vs_vegas_mae": null
+      },
+      "fantasy": {},
+      "betting": {
+        "moneyline_accuracy_pct": 73.3
       }
     }
   ]

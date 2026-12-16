@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:51:00.960484+00:00",
+  "generated_at": "2026-12-16T23:12:24.894881+00:00",
   "weeks": [
     {
       "season": 2026,
@@ -1320,16 +1320,16 @@
       "run_id": "32a5720f2cd7",
       "generated_at": "2026-12-03T17:50:56.981185+00:00",
       "picks_total": 10,
-      "picks_decided": 0,
-      "picks_pending": 10,
+      "picks_decided": 10,
+      "picks_pending": 0,
       "credits_staked": 1000,
-      "credits_staked_decided": 0,
-      "wins": 0,
-      "losses": 0,
+      "credits_staked_decided": 1000,
+      "wins": 4,
+      "losses": 6,
       "pushes": 0,
-      "net_credits_won": 0,
-      "roi_pct": null,
-      "fully_settled": false,
+      "net_credits_won": 551.16,
+      "roi_pct": 55.12,
+      "fully_settled": true,
       "has_picks": true,
       "picks": [
         {
@@ -1346,8 +1346,8 @@
           "reference_line_observed_at": "2026-12-03T17:46:14.032103+00:00",
           "home_team": "PIT",
           "away_team": "HOU",
-          "result": "pending",
-          "pnl": 0.0
+          "result": "win",
+          "pnl": 154.39
         },
         {
           "event_id": "2026_13_GB_NO",
@@ -1363,8 +1363,8 @@
           "reference_line_observed_at": "2026-12-03T17:46:12.664265+00:00",
           "home_team": "NO",
           "away_team": "GB",
-          "result": "pending",
-          "pnl": 0.0
+          "result": "loss",
+          "pnl": -147.0
         },
         {
           "event_id": "2026_13_BUF_NE",
@@ -1380,8 +1380,8 @@
           "reference_line_observed_at": "2026-12-03T17:46:13.851749+00:00",
           "home_team": "NE",
           "away_team": "BUF",
-          "result": "pending",
-          "pnl": 0.0
+          "result": "win",
+          "pnl": 526.75
         },
         {
           "event_id": "2026_13_MIA_DEN",
@@ -1397,8 +1397,8 @@
           "reference_line_observed_at": "2026-12-03T17:46:13.212942+00:00",
           "home_team": "DEN",
           "away_team": "MIA",
-          "result": "pending",
-          "pnl": 0.0
+          "result": "loss",
+          "pnl": -115.0
         },
         {
           "event_id": "2026_13_CIN_CLE",
@@ -1414,8 +1414,8 @@
           "reference_line_observed_at": "2026-12-03T17:46:12.236286+00:00",
           "home_team": "CLE",
           "away_team": "CIN",
-          "result": "pending",
-          "pnl": 0.0
+          "result": "win",
+          "pnl": 267.71
         },
         {
           "event_id": "2026_13_SF_NYG",
@@ -1431,8 +1431,8 @@
           "reference_line_observed_at": "2026-12-03T17:46:12.854196+00:00",
           "home_team": "NYG",
           "away_team": "SF",
-          "result": "pending",
-          "pnl": 0.0
+          "result": "loss",
+          "pnl": -90.0
         },
         {
           "event_id": "2026_13_PHI_ARI",
@@ -1448,8 +1448,8 @@
           "reference_line_observed_at": "2026-12-03T17:46:13.463687+00:00",
           "home_team": "ARI",
           "away_team": "PHI",
-          "result": "pending",
-          "pnl": 0.0
+          "result": "win",
+          "pnl": 167.31
         },
         {
           "event_id": "2026_13_CAR_MIN",
@@ -1465,8 +1465,8 @@
           "reference_line_observed_at": "2026-12-03T17:46:13.656041+00:00",
           "home_team": "MIN",
           "away_team": "CAR",
-          "result": "pending",
-          "pnl": 0.0
+          "result": "loss",
+          "pnl": -82.0
         },
         {
           "event_id": "2026_13_JAX_CHI",
@@ -1482,8 +1482,8 @@
           "reference_line_observed_at": "2026-12-03T17:46:12.019880+00:00",
           "home_team": "CHI",
           "away_team": "JAX",
-          "result": "pending",
-          "pnl": 0.0
+          "result": "loss",
+          "pnl": -73.0
         },
         {
           "event_id": "2026_13_DAL_SEA",
@@ -1499,17 +1499,36 @@
           "reference_line_observed_at": "2026-12-03T17:46:14.179147+00:00",
           "home_team": "SEA",
           "away_team": "DAL",
-          "result": "pending",
-          "pnl": 0.0
+          "result": "loss",
+          "pnl": -58.0
         }
       ]
+    },
+    {
+      "season": 2026,
+      "week": 15,
+      "run_id": "4ea4fdb4344a",
+      "generated_at": "2026-12-16T23:12:23.105366+00:00",
+      "picks_total": 0,
+      "picks_decided": 0,
+      "picks_pending": 0,
+      "credits_staked": 0,
+      "credits_staked_decided": 0,
+      "wins": 0,
+      "losses": 0,
+      "pushes": 0,
+      "net_credits_won": 0,
+      "roi_pct": null,
+      "fully_settled": false,
+      "has_picks": false,
+      "picks": []
     }
   ],
   "season_to_date": {
-    "weeks_fully_settled": 7,
+    "weeks_fully_settled": 8,
     "weeks_pending": 1,
-    "credits_staked": 7000,
-    "net_credits_won": -1495.23,
-    "roi_pct": -21.36
+    "credits_staked": 8000,
+    "net_credits_won": -944.07,
+    "roi_pct": -11.8
   }
 }

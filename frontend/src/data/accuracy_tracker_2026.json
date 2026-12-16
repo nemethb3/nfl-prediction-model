@@ -10,24 +10,24 @@
     },
     "fantasy": {
       "QB": {
-        "correlation": 0.675,
-        "mae": 5.06,
-        "samples": 676
+        "correlation": 0.667,
+        "mae": 5.14,
+        "samples": 730
       },
       "RB": {
-        "correlation": 0.684,
-        "mae": 3.88,
-        "samples": 1385
+        "correlation": 0.677,
+        "mae": 3.91,
+        "samples": 1488
       },
       "WR": {
-        "correlation": 0.481,
-        "mae": 6.21,
-        "samples": 1793
+        "correlation": 0.484,
+        "mae": 6.23,
+        "samples": 1934
       },
       "TE": {
-        "correlation": 0.517,
-        "mae": 3.8,
-        "samples": 882
+        "correlation": 0.521,
+        "mae": 3.76,
+        "samples": 950
       }
     },
     "season_projections": null,
@@ -450,7 +450,24 @@
         "mae_spread": 10.24,
         "vs_vegas_mae": null
       },
-      "fantasy": {},
+      "fantasy": {
+        "QB": {
+          "correlation": 0.601,
+          "mae": 6.1
+        },
+        "RB": {
+          "correlation": 0.563,
+          "mae": 4.35
+        },
+        "WR": {
+          "correlation": 0.518,
+          "mae": 6.5
+        },
+        "TE": {
+          "correlation": 0.599,
+          "mae": 3.18
+        }
+      },
       "betting": {
         "moneyline_accuracy_pct": 73.3
       }

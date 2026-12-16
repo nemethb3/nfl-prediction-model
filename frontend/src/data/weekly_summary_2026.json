@@ -9828,8 +9828,16 @@
             "win_prob_away": 0.502,
             "predicted_spread": -0.0,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Drake Maye (QB)",
+                "Stefon Diggs (WR)",
+                "Mack Hollins (WR)"
+              ],
+              "away": [
+                "Kirk Cousins (QB)",
+                "Justin Jefferson (WR)",
+                "Jordan Addison (WR)"
+              ]
             }
           },
           {
@@ -9841,8 +9849,16 @@
             "win_prob_away": 0.531,
             "predicted_spread": -1.0,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Zay Flowers (WR)",
+                "Jacoby Brissett (QB)",
+                "Lamar Jackson (QB)"
+              ],
+              "away": [
+                "Emeka Egbuka (WR)",
+                "Baker Mayfield (QB)",
+                "Mike Evans (WR)"
+              ]
             }
           },
           {
@@ -9854,8 +9870,16 @@
             "win_prob_away": 0.38,
             "predicted_spread": 3.9,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Bryce Young (QB)",
+                "Tetairoa McMillan (WR)",
+                "Jalen Coker (WR)"
+              ],
+              "away": [
+                "Tyler Shough (QB)",
+                "Chris Olave (WR)",
+                "Devaughn Vele (WR)"
+              ]
             }
           },
           {
@@ -9867,8 +9891,16 @@
             "win_prob_away": 0.342,
             "predicted_spread": 5.2,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Jerry Jeudy (WR)",
+                "Cedric Tillman (WR)",
+                "Jamari Thrash (WR)"
+              ],
+              "away": [
+                "Drake London (WR)",
+                "Michael Penix Jr. (QB)",
+                "Darnell Mooney (WR)"
+              ]
             }
           },
           {
@@ -9880,8 +9912,16 @@
             "win_prob_away": 0.238,
             "predicted_spread": 9.1,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Amon-Ra St. Brown (WR)",
+                "Jared Goff (QB)",
+                "Jameson Williams (WR)"
+              ],
+              "away": [
+                "Cam Ward (QB)",
+                "Chimere Dike (WR)",
+                "Van Jefferson (WR)"
+              ]
             }
           },
           {
@@ -9893,8 +9933,16 @@
             "win_prob_away": 0.797,
             "predicted_spread": -10.6,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Jaylen Waddle (WR)",
+                "Tyreek Hill (WR)",
+                "Malik Washington (WR)"
+              ],
+              "away": [
+                "Caleb Williams (QB)",
+                "Rome Odunze (WR)",
+                "DJ Moore (WR)"
+              ]
             }
           },
           {
@@ -9906,8 +9954,16 @@
             "win_prob_away": 0.624,
             "predicted_spread": -4.0,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Geno Smith (QB)",
+                "Adonai Mitchell (WR)",
+                "Garrett Wilson (WR)"
+              ],
+              "away": [
+                "Courtland Sutton (WR)",
+                "Bo Nix (QB)",
+                "Troy Franklin (WR)"
+              ]
             }
           },
           {
@@ -9919,8 +9975,16 @@
             "win_prob_away": 0.408,
             "predicted_spread": 3.0,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "DeVonta Smith (WR)",
+                "A.J. Brown (WR)",
+                "Jalen Hurts (QB)"
+              ],
+              "away": [
+                "Alec Pierce (WR)",
+                "Michael Pittman (WR)",
+                "Josh Downs (WR)"
+              ]
             }
           },
           {
@@ -9932,8 +9996,16 @@
             "win_prob_away": 0.526,
             "predicted_spread": -0.8,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Jayden Daniels (QB)",
+                "Deebo Samuel Sr. (WR)",
+                "Terry McLaurin (WR)"
+              ],
+              "away": [
+                "C.J. Stroud (QB)",
+                "Nico Collins (WR)",
+                "Jayden Higgins (WR)"
+              ]
             }
           },
           {
@@ -9945,8 +10017,16 @@
             "win_prob_away": 0.336,
             "predicted_spread": 5.4,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Tre Tucker (WR)",
+                "Tyler Lockett (WR)",
+                "Dont'e Thornton Jr. (WR)"
+              ],
+              "away": [
+                "Ladd McConkey (WR)",
+                "Justin Herbert (QB)",
+                "Keenan Allen (WR)"
+              ]
             }
           },
           {
@@ -9958,8 +10038,16 @@
             "win_prob_away": 0.543,
             "predicted_spread": -1.4,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Joe Burrow (QB)",
+                "Ja'Marr Chase (WR)",
+                "Tee Higgins (WR)"
+              ],
+              "away": [
+                "Patrick Mahomes (QB)",
+                "Rashee Rice (WR)",
+                "Marquise Brown (WR)"
+              ]
             }
           },
           {
@@ -9971,8 +10059,16 @@
             "win_prob_away": 0.312,
             "predicted_spread": 6.3,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Jaxon Smith-Njigba (WR)",
+                "Rashid Shaheed (WR)",
+                "Cooper Kupp (WR)"
+              ],
+              "away": [
+                "Wan'Dale Robinson (WR)",
+                "Jameis Winston (QB)",
+                "Darius Slayton (WR)"
+              ]
             }
           },
           {
@@ -9984,8 +10080,16 @@
             "win_prob_away": 0.393,
             "predicted_spread": 3.5,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Brock Purdy (QB)",
+                "Jauan Jennings (WR)",
+                "Ricky Pearsall (WR)"
+              ],
+              "away": [
+                "Puka Nacua (WR)",
+                "Matthew Stafford (QB)",
+                "Davante Adams (WR)"
+              ]
             }
           },
           {
@@ -9997,8 +10101,16 @@
             "win_prob_away": 0.574,
             "predicted_spread": -2.4,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Jordan Love (QB)",
+                "Romeo Doubs (WR)",
+                "Christian Watson (WR)"
+              ],
+              "away": [
+                "Josh Allen (QB)",
+                "Khalil Shakir (WR)",
+                "Keon Coleman (WR)"
+              ]
             }
           },
           {
@@ -10010,12 +10122,111 @@
             "win_prob_away": 0.395,
             "predicted_spread": 3.4,
             "key_players": {
-              "home": [],
-              "away": []
+              "home": [
+                "Trevor Lawrence (QB)",
+                "Jakobi Meyers (WR)",
+                "Parker Washington (WR)"
+              ],
+              "away": [
+                "Aaron Rodgers (QB)",
+                "DK Metcalf (WR)",
+                "Calvin Austin III (WR)"
+              ]
             }
           }
         ],
-        "top_fantasy_plays": []
+        "top_fantasy_plays": [
+          {
+            "player_name": "Jahmyr Gibbs",
+            "position": "RB",
+            "team": "DET",
+            "opponent": "TEN",
+            "projected_ppr": 29.7,
+            "matchup_quality": "neutral",
+            "injury_status": "healthy"
+          },
+          {
+            "player_name": "Joe Burrow",
+            "position": "QB",
+            "team": "CIN",
+            "opponent": "KC",
+            "projected_ppr": 23.6,
+            "matchup_quality": "neutral",
+            "injury_status": "healthy"
+          },
+          {
+            "player_name": "Christian McCaffrey",
+            "position": "RB",
+            "team": "SF",
+            "opponent": "LA",
+            "projected_ppr": 22.6,
+            "matchup_quality": "neutral",
+            "injury_status": "healthy"
+          },
+          {
+            "player_name": "Jaxon Smith-Njigba",
+            "position": "WR",
+            "team": "SEA",
+            "opponent": "NYG",
+            "projected_ppr": 22.0,
+            "matchup_quality": "neutral",
+            "injury_status": "healthy"
+          },
+          {
+            "player_name": "Chuba Hubbard",
+            "position": "RB",
+            "team": "CAR",
+            "opponent": "NO",
+            "projected_ppr": 21.8,
+            "matchup_quality": "neutral",
+            "injury_status": "healthy"
+          },
+          {
+            "player_name": "Puka Nacua",
+            "position": "WR",
+            "team": "LA",
+            "opponent": "SF",
+            "projected_ppr": 21.8,
+            "matchup_quality": "neutral",
+            "injury_status": "healthy"
+          },
+          {
+            "player_name": "Josh Allen",
+            "position": "QB",
+            "team": "BUF",
+            "opponent": "GB",
+            "projected_ppr": 21.6,
+            "matchup_quality": "neutral",
+            "injury_status": "healthy"
+          },
+          {
+            "player_name": "Brock Purdy",
+            "position": "QB",
+            "team": "SF",
+            "opponent": "LA",
+            "projected_ppr": 20.9,
+            "matchup_quality": "neutral",
+            "injury_status": "healthy"
+          },
+          {
+            "player_name": "Dak Prescott",
+            "position": "QB",
+            "team": "DAL",
+            "opponent": null,
+            "projected_ppr": 20.7,
+            "matchup_quality": "neutral",
+            "injury_status": "healthy"
+          },
+          {
+            "player_name": "C.J. Stroud",
+            "position": "QB",
+            "team": "HOU",
+            "opponent": "WAS",
+            "projected_ppr": 20.3,
+            "matchup_quality": "neutral",
+            "injury_status": "healthy"
+          }
+        ]
       },
       "season_context": {
         "week": 13,
@@ -10318,7 +10529,92 @@
           }
         ]
       },
-      "top_performers": null,
+      "top_performers": {
+        "best": [
+          {
+            "player_name": "Spencer Rattler",
+            "position": "QB",
+            "team": "NO",
+            "projected_ppr": 1.1,
+            "actual_ppr": 30.9,
+            "difference": 29.8
+          },
+          {
+            "player_name": "Justin Herbert",
+            "position": "QB",
+            "team": "LAC",
+            "projected_ppr": 10.7,
+            "actual_ppr": 32.6,
+            "difference": 21.9
+          },
+          {
+            "player_name": "Raheim Sanders",
+            "position": "RB",
+            "team": "CLE",
+            "projected_ppr": 2.0,
+            "actual_ppr": 22.7,
+            "difference": 20.7
+          },
+          {
+            "player_name": "Sam Darnold",
+            "position": "QB",
+            "team": "SEA",
+            "projected_ppr": 9.1,
+            "actual_ppr": 29.4,
+            "difference": 20.3
+          },
+          {
+            "player_name": "Jaxon Smith-Njigba",
+            "position": "WR",
+            "team": "SEA",
+            "projected_ppr": 22.0,
+            "actual_ppr": 42.1,
+            "difference": 20.1
+          }
+        ],
+        "worst": [
+          {
+            "player_name": "Jahmyr Gibbs",
+            "position": "RB",
+            "team": "DET",
+            "projected_ppr": 29.7,
+            "actual_ppr": 0.0,
+            "difference": -29.7
+          },
+          {
+            "player_name": "Puka Nacua",
+            "position": "WR",
+            "team": "LA",
+            "projected_ppr": 21.8,
+            "actual_ppr": 0.0,
+            "difference": -21.8
+          },
+          {
+            "player_name": "D'Andre Swift",
+            "position": "RB",
+            "team": "CHI",
+            "projected_ppr": 17.0,
+            "actual_ppr": 0.0,
+            "difference": -17.0
+          },
+          {
+            "player_name": "Tyler Shough",
+            "position": "QB",
+            "team": "NO",
+            "projected_ppr": 15.9,
+            "actual_ppr": 0.0,
+            "difference": -15.9
+          },
+          {
+            "player_name": "Drake Maye",
+            "position": "QB",
+            "team": "NE",
+            "projected_ppr": 15.4,
+            "actual_ppr": 0.0,
+            "difference": -15.4
+          }
+        ]
+      },
       "next_week": {
         "week": 15,
         "games": [
@@ -10332,8 +10628,8 @@
             "predicted_spread": -8.7,
             "key_players": {
               "home": [
-                "Ladd McConkey (WR)",
                 "Justin Herbert (QB)",
+                "Ladd McConkey (WR)",
                 "Keenan Allen (WR)"
               ],
               "away": [
@@ -10359,8 +10655,8 @@
               ],
               "away": [
                 "Jaxon Smith-Njigba (WR)",
-                "Rashid Shaheed (WR)",
-                "Cooper Kupp (WR)"
+                "Sam Darnold (QB)",
+                "Rashid Shaheed (WR)"
               ]
             }
           },
@@ -10459,7 +10755,7 @@
             "key_players": {
               "home": [
                 "Wan'Dale Robinson (WR)",
-                "Jameis Winston (QB)",
+                "J.J. McCarthy (QB)",
                 "Darius Slayton (WR)"
               ],
               "away": [
@@ -10505,8 +10801,8 @@
                 "Mike Evans (WR)"
               ],
               "away": [
-                "Tyler Shough (QB)",
                 "Chris Olave (WR)",
+                "Tyler Shough (QB)",
                 "Devaughn Vele (WR)"
               ]
             }
@@ -10665,7 +10961,16 @@
             "position": "RB",
             "team": "DET",
             "opponent": "MIN",
-            "projected_ppr": 29.7,
+            "projected_ppr": 27.5,
+            "matchup_quality": "neutral",
+            "injury_status": "healthy"
+          },
+          {
+            "player_name": "Chuba Hubbard",
+            "position": "RB",
+            "team": "CAR",
+            "opponent": "CIN",
+            "projected_ppr": 23.2,
             "matchup_quality": "neutral",
             "injury_status": "healthy"
           },
@@ -10674,16 +10979,16 @@
             "position": "QB",
             "team": "CIN",
             "opponent": "CAR",
-            "projected_ppr": 23.6,
+            "projected_ppr": 23.1,
             "matchup_quality": "neutral",
             "injury_status": "healthy"
           },
           {
-            "player_name": "Christian McCaffrey",
-            "position": "RB",
-            "team": "SF",
-            "opponent": "LAC",
-            "projected_ppr": 22.6,
+            "player_name": "Josh Allen",
+            "position": "QB",
+            "team": "BUF",
+            "opponent": "CHI",
+            "projected_ppr": 22.7,
             "matchup_quality": "neutral",
             "injury_status": "healthy"
           },
@@ -10697,11 +11002,11 @@
             "injury_status": "healthy"
           },
           {
-            "player_name": "Chuba Hubbard",
+            "player_name": "Christian McCaffrey",
             "position": "RB",
-            "team": "CAR",
-            "opponent": "CIN",
-            "projected_ppr": 21.8,
+            "team": "SF",
+            "opponent": "LAC",
+            "projected_ppr": 21.9,
             "matchup_quality": "neutral",
             "injury_status": "healthy"
           },
@@ -10715,20 +11020,11 @@
             "injury_status": "healthy"
           },
           {
-            "player_name": "Josh Allen",
-            "position": "QB",
-            "team": "BUF",
-            "opponent": "CHI",
-            "projected_ppr": 21.6,
-            "matchup_quality": "neutral",
-            "injury_status": "healthy"
-          },
-          {
             "player_name": "Brock Purdy",
             "position": "QB",
             "team": "SF",
             "opponent": "LAC",
-            "projected_ppr": 20.9,
+            "projected_ppr": 20.8,
             "matchup_quality": "neutral",
             "injury_status": "healthy"
           },
@@ -10746,7 +11042,7 @@
             "position": "QB",
             "team": "HOU",
             "opponent": "JAX",
-            "projected_ppr": 20.3,
+            "projected_ppr": 19.7,
             "matchup_quality": "neutral",
             "injury_status": "healthy"
           }

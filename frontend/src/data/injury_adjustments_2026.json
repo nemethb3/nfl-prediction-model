@@ -1,6 +1,6 @@
 {
   "week": 15,
-  "generated_at": "2026-12-16T23:11:07.977397+00:00",
+  "generated_at": "2026-12-16T23:29:41.578998+00:00",
   "source": "ESPN live injury report (site.api.espn.com/.../nfl/injuries) - see get_espn_injuries.py",
   "methodology_note": "Real, disclosed scope: confirmed Out/Injured Reserve players are shown with adjusted_projected_ppr=0.0 (a real fact - they won't play). Questionable players are flagged but NOT numerically adjusted - no real, fit model exists in this project for how much a game-status designation should reduce a projection, so none was invented. Backup players are NOT boosted for the same reason - no real model exists for how much workload/points a backup absorbs when a starter is out. This is a real, separate overlay - it does not modify player_props_2026.json, fantasy_rankings_2026.json, games_2026.json, or data/locked_predictions/.",
   "confirmed_out_count": 11,
@@ -17,7 +17,7 @@
       "detail": "Sprain",
       "return_date": "2026-12-27",
       "source_note": "Shough (shoulder) said Wednesday that he isn't throwing yet but hopes to do so \"in the next week or two,\" Jeff Nowak of The Big 870 New Orleans reports.",
-      "original_projected_ppr": 15.9,
+      "original_projected_ppr": 14.7,
       "adjusted_projected_ppr": 0.0
     },
     {
@@ -30,7 +30,7 @@
       "detail": "Fracture",
       "return_date": "2027-01-03",
       "source_note": "Head coach Mike Vrabel confirmed Monday that Maye (fibula) will remain out for the Patriots' Week 15 game against the Chiefs and was non-committal on a target date for the quarterback's return, Doug Kyed of the Boston Herald reports.",
-      "original_projected_ppr": 15.4,
+      "original_projected_ppr": 14.2,
       "adjusted_projected_ppr": 0.0
     },
     {
@@ -69,7 +69,7 @@
       "detail": "Sprain",
       "return_date": "2026-12-25",
       "source_note": "Bears head coach Ben Johnson said Tuesday that Loveland (knee) won't practice this week, Courtney Cronin of ESPN.com reports.",
-      "original_projected_ppr": 8.2,
+      "original_projected_ppr": 7.6,
       "adjusted_projected_ppr": 0.0
     },
     {
@@ -82,7 +82,7 @@
       "detail": "Surgery",
       "return_date": "2026-12-27",
       "source_note": "Jackson (thumb) hasn't been ruled out from playing again this season despite the fact that Baltimore is essentially eliminated from playoff contention, Jamison Hensley of ESPN reports.",
-      "original_projected_ppr": 6.8,
+      "original_projected_ppr": 6.2,
       "adjusted_projected_ppr": 0.0
     },
     {
@@ -95,7 +95,7 @@
       "detail": "Sprain",
       "return_date": "2026-12-27",
       "source_note": "Vidal (knee)  is ruled out for Thursday's game against San Francisco.",
-      "original_projected_ppr": 5.1,
+      "original_projected_ppr": 4.7,
       "adjusted_projected_ppr": 0.0
     },
     {
@@ -108,7 +108,7 @@
       "detail": "Not Specified",
       "return_date": "2026-12-21",
       "source_note": "Coach Mike Vrabel noted Wednesday that Henderson (illness) has a chance to play Monday night against the Chiefs, Taylor Kyles of CLNSMedia.com reports.",
-      "original_projected_ppr": 3.0,
+      "original_projected_ppr": 2.8,
       "adjusted_projected_ppr": 0.0
     },
     {
@@ -121,7 +121,7 @@
       "detail": "Surgery",
       "return_date": "2027-02-15",
       "source_note": "Giants head coach John Harbaugh said Friday that it would \"be a stretch\" for Dart (knee) to return for the playoffs, Dan Duggan of The Athletic reports.",
-      "original_projected_ppr": 2.3,
+      "original_projected_ppr": 2.1,
       "adjusted_projected_ppr": 0.0
     },
     {
@@ -134,7 +134,7 @@
       "detail": "Not Specified",
       "return_date": "2027-02-15",
       "source_note": "Kmet (knee) is walking around as his recovery progresses, Chris Emma of 104.3 The Score Chicago reports.",
-      "original_projected_ppr": 2.1,
+      "original_projected_ppr": 1.9,
       "adjusted_projected_ppr": 0.0
     },
     {
@@ -160,8 +160,8 @@
       "detail": "Sprain",
       "return_date": "2026-12-20",
       "source_note": "Gibbs (ankle) was listed as a limited participant on Wednesday's injury report, according to the Lions' official X account.",
-      "original_projected_ppr": 29.7,
-      "adjusted_projected_ppr": 29.7
+      "original_projected_ppr": 27.5,
+      "adjusted_projected_ppr": 27.5
     },
     {
       "name": "Bucky Irving",
@@ -173,8 +173,8 @@
       "detail": "Not Specified",
       "return_date": "2026-12-20",
       "source_note": "Irving (ankle/personal) was listed as a non-participant on Wednesday's injury report, Scott Smith of the Buccaneers' official site reports.",
-      "original_projected_ppr": 19.4,
-      "adjusted_projected_ppr": 19.4
+      "original_projected_ppr": 18.6,
+      "adjusted_projected_ppr": 18.6
     },
     {
       "name": "Patrick Mahomes",
@@ -186,8 +186,8 @@
       "detail": "Strain",
       "return_date": "2026-12-21",
       "source_note": "Mahomes, who tweaked his left hamstring during Sunday's 30-20 loss to the Bengals, vowed afterward that he'll ready to play in next Monday's game against the Patriots, Ian Rapoport of NFL Network reports.",
-      "original_projected_ppr": 18.6,
-      "adjusted_projected_ppr": 18.6
+      "original_projected_ppr": 18.4,
+      "adjusted_projected_ppr": 18.4
     },
     {
       "name": "Trevor Lawrence",
@@ -199,8 +199,8 @@
       "detail": "Concussion",
       "return_date": "2026-12-20",
       "source_note": "Lawrence (concussion) wasn't seen during the media-access portion of Wednesday's practice, Demetrius Harvey of The Florida Times-Union reports.",
-      "original_projected_ppr": 18.0,
-      "adjusted_projected_ppr": 18.0
+      "original_projected_ppr": 17.3,
+      "adjusted_projected_ppr": 17.3
     },
     {
       "name": "Tony Pollard",
@@ -212,8 +212,8 @@
       "detail": null,
       "return_date": "2026-12-20",
       "source_note": "Pollard (ankle) didn't practice Wednesday.",
-      "original_projected_ppr": 14.8,
-      "adjusted_projected_ppr": 14.8
+      "original_projected_ppr": 15.5,
+      "adjusted_projected_ppr": 15.5
     },
     {
       "name": "Zay Flowers",
@@ -238,8 +238,8 @@
       "detail": null,
       "return_date": "2026-12-20",
       "source_note": "questionable",
-      "original_projected_ppr": 12.8,
-      "adjusted_projected_ppr": 12.8
+      "original_projected_ppr": 12.5,
+      "adjusted_projected_ppr": 12.5
     },
     {
       "name": "Harold Fannin Jr.",
@@ -251,34 +251,8 @@
       "detail": null,
       "return_date": "2026-12-20",
       "source_note": "Fannin (groin) was a limited participant in Wednesday's practice, Chris Easterling of the Akron Beacon Journalreports.",
-      "original_projected_ppr": 12.1,
-      "adjusted_projected_ppr": 12.1
-    },
-    {
-      "name": "Quinshon Judkins",
-      "team": "CLE",
-      "position": "RB",
-      "status": "Questionable",
-      "confirmed_out": false,
-      "body_part": "Concussion",
-      "detail": "Concussion",
-      "return_date": "2026-12-20",
-      "source_note": "Judkins (concussion) was listed as a non-participant on Wednesday's injury report, Chris Easterling of the Akron Beacon Journal reports.",
-      "original_projected_ppr": 10.6,
-      "adjusted_projected_ppr": 10.6
-    },
-    {
-      "name": "Ollie Gordon II",
-      "team": "MIA",
-      "position": "RB",
-      "status": "Questionable",
-      "confirmed_out": false,
-      "body_part": "Ankle",
-      "detail": "Soreness",
-      "return_date": "2026-12-20",
-      "source_note": "Gordon (ankle) won't practice Wednesday, Travis Wingfield of the Dolphins' official site reports.",
-      "original_projected_ppr": 10.6,
-      "adjusted_projected_ppr": 10.6
+      "original_projected_ppr": 12.4,
+      "adjusted_projected_ppr": 12.4
     },
     {
       "name": "T.J. Hockenson",
@@ -307,6 +281,32 @@
       "adjusted_projected_ppr": 10.5
     },
     {
+      "name": "Quinshon Judkins",
+      "team": "CLE",
+      "position": "RB",
+      "status": "Questionable",
+      "confirmed_out": false,
+      "body_part": "Concussion",
+      "detail": "Concussion",
+      "return_date": "2026-12-20",
+      "source_note": "Judkins (concussion) was listed as a non-participant on Wednesday's injury report, Chris Easterling of the Akron Beacon Journal reports.",
+      "original_projected_ppr": 9.8,
+      "adjusted_projected_ppr": 9.8
+    },
+    {
+      "name": "Ollie Gordon II",
+      "team": "MIA",
+      "position": "RB",
+      "status": "Questionable",
+      "confirmed_out": false,
+      "body_part": "Ankle",
+      "detail": "Soreness",
+      "return_date": "2026-12-20",
+      "source_note": "Gordon (ankle) won't practice Wednesday, Travis Wingfield of the Dolphins' official site reports.",
+      "original_projected_ppr": 9.8,
+      "adjusted_projected_ppr": 9.8
+    },
+    {
       "name": "Parker Washington",
       "team": "JAX",
       "position": "WR",
@@ -329,21 +329,8 @@
       "detail": "Not Specified",
       "return_date": "2026-12-20",
       "source_note": "Waller (knee) didn't practice Wednesday.",
-      "original_projected_ppr": 8.6,
-      "adjusted_projected_ppr": 8.6
-    },
-    {
-      "name": "Dallas Goedert",
-      "team": "PHI",
-      "position": "TE",
-      "status": "Questionable",
-      "confirmed_out": false,
-      "body_part": "Shoulder",
-      "detail": "Not Specified",
-      "return_date": "2026-12-19",
-      "source_note": "Goedert (shoulder) practiced in a limited capacity Wednesday.",
-      "original_projected_ppr": 6.7,
-      "adjusted_projected_ppr": 6.7
+      "original_projected_ppr": 7.9,
+      "adjusted_projected_ppr": 7.9
     },
     {
       "name": "KaVontae Turpin",
@@ -368,8 +355,21 @@
       "detail": null,
       "return_date": "2026-12-20",
       "source_note": "Dulcich (ankle) was a limited practice participant Wednesday, Rob Demovsky of ESPN.com reports.",
-      "original_projected_ppr": 6.3,
-      "adjusted_projected_ppr": 6.3
+      "original_projected_ppr": 6.4,
+      "adjusted_projected_ppr": 6.4
+    },
+    {
+      "name": "Dallas Goedert",
+      "team": "PHI",
+      "position": "TE",
+      "status": "Questionable",
+      "confirmed_out": false,
+      "body_part": "Shoulder",
+      "detail": "Not Specified",
+      "return_date": "2026-12-19",
+      "source_note": "Goedert (shoulder) practiced in a limited capacity Wednesday.",
+      "original_projected_ppr": 6.2,
+      "adjusted_projected_ppr": 6.2
     },
     {
       "name": "Josh Jacobs",
@@ -381,8 +381,8 @@
       "detail": "Not Specified",
       "return_date": "2026-12-20",
       "source_note": "Jacobs (finger/quadricep) practiced on a limited basis Wednesday, Rob Demovsky of ESPN.com reports.",
-      "original_projected_ppr": 4.5,
-      "adjusted_projected_ppr": 4.5
+      "original_projected_ppr": 5.6,
+      "adjusted_projected_ppr": 5.6
     },
     {
       "name": "Jake Ferguson",
